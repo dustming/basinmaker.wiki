@@ -1,7 +1,8 @@
 *Function:
    This ArcGIS toolbox generated the weight of NetCDF grids for each polygon(HRU/sub-basin)
 *Required inputs:
-    Only require two files: NetCDF file and HRU/sub-basin polygon files. Two files should under the same coordinate system. The WGS 84 is preferred. 
+    Only require two files: NetCDF file and HRU/sub-basin polygon files. 
+    Two files should under the same coordinate system. The WGS 84 is preferred. 
     1. NetCDF forcing structure:
          dimensions:  
             rlat = 12 ;  
