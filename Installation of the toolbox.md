@@ -13,7 +13,7 @@ To do....
 
 ## Install required addtional packages
 
-- Required python packages 
+### Required python packages 
 
 Following python packages are needed: os, sys, numpy, shutli, distutils, tempfile, copy, pandas, sqlite3. Those packaged need to be installed into the QGIS python. Methods to install python packages in QGIS python can be found [here](https://landscapearchaeology.org/2018/installing-python-packages-in-qgis-3-for-windows/). Option 2 in this link was tested. 
 
