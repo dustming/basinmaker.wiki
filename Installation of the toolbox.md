@@ -27,4 +27,4 @@ Following GRASS addon is needed 'r.accumulate', 'r.clip', 'r.stream.basins', 'r.
 ## Install Lake river routing toolbox  
 
 - Download the lake river routing toolbox 
-Download source code of the lake river routing toolbox (Toolbox_QGIS) from [here] (https://github.com/dustming/RoutingTool/tree/master/Toolbox_QGIS). Put the downloaded source code in any prefered folder for example 'C:/Document/Toolbox_QGIS/'. And then add 'C:/Document/Toolbox_QGIS/' into system variables: 'PYTHONPATH' and 'Path'. 
+Download source code of the lake river routing toolbox (Toolbox_QGIS) from [here](https://github.com/dustming/RoutingTool/tree/master/Toolbox_QGIS). Put the downloaded source code in any prefered folder for example 'C:/Document/Toolbox_QGIS/'. And then add 'C:/Document/Toolbox_QGIS/' into system variables: 'PYTHONPATH' and 'Path'. 
