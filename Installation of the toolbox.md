@@ -3,7 +3,9 @@
 
 1. [Install required softwares (QGIS, GRASS and GDAL)](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-required-softwares-(QGIS,-GRASS-and-GDAL)) 
 2. [Install required addtional packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-required-addtional-packages) 
-2. [Install Lake river routing toolbox](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-Lake-river-routing-toolbox ) 
+3. [Install Lake river routing toolbox](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-Lake-river-routing-toolbox) 
+4. [Validate installation](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#[Validate-installation) 
+
 
 
 ## Installation required softwares (QGIS, GRASS and GDAL)
@@ -79,5 +81,6 @@ set QGIS_PREFIX_PATH=%OSGEO4W_ROOT:\=/%/apps/qgis
 cmd.exe    
 ```
 
+## Validate installation
 
 
