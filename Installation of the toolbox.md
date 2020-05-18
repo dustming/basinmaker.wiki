@@ -17,7 +17,7 @@ To do....
 
 Following python packages are needed: os, sys, numpy, shutli, distutils, tempfile, copy, pandas, sqlite3. Those packaged need to be installed into the QGIS python. Methods to install python packages in QGIS python can be found [here](https://landscapearchaeology.org/2018/installing-python-packages-in-qgis-3-for-windows/). Option 2 in this link was tested. 
 
-- Required GRASS addons 
+### Required GRASS addons 
 
 Following GRASS addon is needed 'r.accumulate', 'r.clip', 'r.stream.basins', 'r.stream.order', 'r.stream.segment', 'r.stream.snap'. Procedures to install GRASS addon can be found [here](https://grasswiki.osgeo.org/wiki/AddOns). Note GRASS and GDAL is not needed for several post processing tools.  
 
