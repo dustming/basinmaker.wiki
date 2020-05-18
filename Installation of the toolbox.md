@@ -86,4 +86,19 @@ cmd.exe
 
 ## Validate installation
 
+First, open a command line window and type
 
+```
+QGIS_Toolbox.bat
+```
+If all system variables are successfully assgined, a new command line window will pop up. Then type
+
+```
+python
+``` 
+And then 
+
+```
+from ToolboxClass import LRRT
+```
+If everything goes on well, 'LRRT' will be successfully loaded.
