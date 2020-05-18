@@ -35,7 +35,10 @@ Following GRASS addon is needed 'r.accumulate', 'r.clip', 'r.stream.basins', 'r.
 
 Download source code of the lake river routing toolbox (Toolbox_QGIS) from [here](https://github.com/dustming/RoutingTool/tree/master/Toolbox_QGIS). Put the downloaded source code in any prefered folder for example 'C:/Document/Toolbox_QGIS/'. And then add 'C:/Document/Toolbox_QGIS/' into system variables: 'PYTHONPATH' and 'Path'. 
 
-- Modify 'QGIS_Toolbox.bat' in the toolbox source code folder, an example of the 'QGIS_Toolbox.bat' is shown here, you need modify the path of each variables based on your installation of QGIS. 
+- Modify 'QGIS_Toolbox.bat' in the toolbox source code folder 
+
+An example of the 'QGIS_Toolbox.bat' is shown here, you need modify the path of each variables based on your installation of QGIS. 
+
 ```
 @echo off
 
