@@ -5,4 +5,4 @@ https://github.com/dustming/RoutingTool/wiki/
 
 ## Installation required softwares (QGIS, GRASS and GDAL)
 ### For windows system 
-QGIS, GRASS and GDAL needs to be installed and can be dowloaded from [here](https://qgis.org/en/site/forusers/download.html). QGIS 3.x with GRASS 7.x is prefered. 
+QGIS, GRASS and GDAL needs to be installed and can be dowloaded from [here](https://qgis.org/en/site/forusers/download.html). QGIS 3.x standalone installation is prefered. Normally QGIS 3.x intaller will automatecally intall both Gdal and GRASS 7.x within QGSI folders.  
