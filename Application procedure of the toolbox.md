@@ -223,7 +223,7 @@ The updated lake river routing network by selecting lakes is showed in following
     <img src="https://github.com/dustming/RoutingTool/wiki/Figures/postprocess_fig4.png" width="100%" height="100%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 4</b>: Updated lake river routing network after selecting lakes. The original lake river routing network before simplification is showed in Figure 2 <br>
+    <figcaption width="50%"> <b>Figure 4</b>: Updated lake river routing network after selecting lakes. The original lake river routing network before lake selection is showed in Figure 2 <br>
     </figcaption>
     </font>
 </figure> 
