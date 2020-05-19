@@ -171,7 +171,7 @@ The extracted routing product by this example is showed in following Figures
     <img src="https://github.com/dustming/RoutingTool/wiki/Figures/postprocess_fig3.png" width="100%" height="100%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 3</b>: Simplify lake river routing network by remove river reaches with drainage area smaller than 80 km<sup>2</sup>. The original lake river routing network before simplification is showed in Figure 1 <br>
+    <figcaption width="50%"> <b>Figure 3</b>: Simplify lake river routing network by remove river reaches with drainage area smaller than 80 km<sup>2</sup>. The original lake river routing network before simplification is showed in Figure 2 <br>
     </figcaption>
     </font>
 </figure> 
@@ -223,7 +223,7 @@ The updated lake river routing network by selecting lakes is showed in following
     <img src="https://github.com/dustming/RoutingTool/wiki/Figures/postprocess_fig4.png" width="100%" height="100%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 4</b>: Updated lake river routing network after selecting lakes. The original lake river routing network before simplification is showed in Figure 1 <br>
+    <figcaption width="50%"> <b>Figure 4</b>: Updated lake river routing network after selecting lakes. The original lake river routing network before simplification is showed in Figure 2 <br>
     </figcaption>
     </font>
 </figure> 
