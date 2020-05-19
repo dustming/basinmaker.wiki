@@ -8,4 +8,5 @@ Funded under Lake Futures project of Global Water Futures program.
 Table of contents:
 - [[Home]]
 - [[Installation of the toolbox]]
-- [[Application procedure of the toolbox]]
+- [[Applicaiton procedure for post processing tools]]
+- [[Applicaiton procedure for watershed delieation with lakes]]
