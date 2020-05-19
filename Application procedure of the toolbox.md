@@ -124,6 +124,60 @@ The extracted routing product by this example is showed in following Figures
     </font>
 </figure> 
 
+### Tool to simplify the river system
+
+#### Customize_Routing_Topology
+
+This tool allow user to simplify the lake river routing product by remove river reaches with drainage area samaller than a area thresthold (Area_Min, in km<sup>2</sup>). To do, needs update None connected lake catchements. 
+
+Usage:
+```
+RTtool.Customize_Routing_Topology(DataFolder = Extracted_example_folder,Area_Min = 80)
+
+```
+For example:
+
+```
+### import routing toolbox 
+from ToolboxClass import LRRT
+import os
+
+### Define Path to the generated lake-river routing products 
+Path_final_riv             = os.path.join(Example_folder,finalriv_info.shp)
+Path_final_riv_ply         = os.path.join(Example_folder,finalriv_info.shp)
+Non_con_lake_ply           = os.path.join(Example_folder,finalriv_info.shp)
+Con_lake_ply               = os.path.join(Example_folder,finalriv_info.shp)
+Non_con_lake_cat           = os.path.join(Example_folder,finalriv_info.shp)
+
+### Initialize routing toolbox 
+RTtool=LRRT()
+
+### find subids of observation guage 05PB009
+SubId = RTtool.Locate_subid_needsbyuser(Path_products = Path_final_riv_ply,Guage_NMS = ['05PB009'])
+
+### Extract Subbasins in the drainage region controlled by 
+RTtool.Select_Routing_product_based_SubId(Path_final_riv = Path_final_riv,Path_final_riv_ply = Path_final_riv_ply,Path_Con_Lake_ply = Con_lake_ply,Path_NonCon_Lake_ply=Non_con_lake_ply,Path_NonClakeinfo = Non_con_lake_cat,mostdownid = SubId)
+
+### Remove river reaches with drainage area smaller than Area_Min in km<sup>2</sup>
+Extracted_example_folder = os.path.join(Datafolder,'SubId_'+str(SubId))
+RTtool.Customize_Routing_Topology(DataFolder = Extracted_example_folder,Area_Min = 80)
+
+```
+
+The extracted routing product by this example is showed in following Figures
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/postprocess_fig3.png" width="100%" height="100%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 3</b>: Simplify lake river routing network by remove river reaches with drainage area smaller than 80 km<sup>2</sup>. The original lake river routing network before simplification is showed in Figure 1 <br>
+    </figcaption>
+    </font>
+</figure> 
+
+
+
  
 
 
