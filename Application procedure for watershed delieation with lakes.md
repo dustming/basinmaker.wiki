@@ -19,9 +19,14 @@ To delineate watershed with lakes, following dataset are needed:
 
 - Lake polygons:   The lake polygon should be in ESRI shp format. Follow attributes needs to be inluced in the lake polygon shpfile: 1) ***Hylak_id***, the unique Id of each lake within the lake polygon shpfile; 2) ***Lake_type***, type of the lake should be interger; 3) ***Vol_total***, the volume of the lake in km<sup>3</sup>; 4) ***Depth_avg***, the average depth of the lake in m; 5) ***Lake_area***, the area of the lake in km<sup>2</sup>. The Lake polygons can be obtained from [HydroLAKE database]((https://www.hydrosheds.org/)) and all requred attribute are included. To use lake polygon from other source, required attributes need to be added into the attribute table.    
 
-- Obervation point file: This is a pointfiles indecate the location of the streamflow observation guages. Following attribute needs to be included in this files: 1) ***STATION_NU***, the name of the observation guage; 2) ***DA_obs***, Observed drainage area in km<sup>2</sup>; and 3) ***SRC_obs***, the source of the observation guage, 'CA' for guage in Canada and 'US' for observation gauge in United States. 
+- Obervation point file: This is a pointfiles indecate the location of the streamflow observation guages. Following attribute needs to be included in this files: 1) ***STATION_NU***, the name of the observation guage; 2) ***Obs_ID***, the observation guage ID, which is a unique number assigned to each gauge; 3) ***DA_obs***, Observed drainage area in km<sup>2</sup>; and 4) ***SRC_obs***, the source of the observation guage, 'CA' for guage in Canada and 'US' for observation gauge in United States.
 
-- Banfull width, depth and discharge,   
+- Stream shpfile for Banfull width, depth and discharge, It is a line shpfile indicate river segments.The Banfull width, depth and discharge for each river segment is stored in the attribute of this line shpfile. 1)  ***WIDTH***, is the bankfull width in m; 2) ***DEPTH***, is the bankfull depth in m; 3) ***Q_Mean***, is the annual mean discharge in m<sup>3</sup>/s. Corespond to "narivs_new_b5.shp" in the example folder. 
+
+-    
+
+
+
 
        
 
