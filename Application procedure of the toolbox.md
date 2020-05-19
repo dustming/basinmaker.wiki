@@ -1,8 +1,8 @@
 
 **Table of Contents**
 
-1. [Applicaiton procedure for watershed delieation with lakes](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Applicaiton-procedure-for-watershed-delieation-with-lakes) 
-2. [Applicaiton procedure for post processings](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Applicaiton-procedure-for-post-processings) 
+1. [Applicaiton procedure for watershed delieation with lakes](https://github.com/dustming/RoutingTool/wiki/Application-procedure-of-the-toolbox#Applicaiton-procedure-for-watershed-delieation-with-lakes) 
+2. [Applicaiton procedure for post processings](https://github.com/dustming/RoutingTool/wiki/Application-procedure-of-the-toolbox#Applicaiton-procedure-for-post-processings) 
 
 
 
