@@ -34,4 +34,5 @@ To delineate watershed with lakes, following dataset are needed:
 
 
 ## Applicaiton procedure for post processings
+An example of input dataset for a post processing tools can be downloaded [here](https://github.com/dustming/RoutingTool/wiki/Files/Example_for_post_processing.zip.zip).
 
