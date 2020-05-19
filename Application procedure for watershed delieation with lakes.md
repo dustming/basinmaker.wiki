@@ -1,6 +1,4 @@
-# Applicaiton procedure for watershed delieation with lakes
-
-## Requried inputs dataset
+# Requried inputs dataset
 
 An example of input dataset for a small watershed can be downloaded [here](https://github.com/dustming/RoutingTool/wiki/Files/Example_Watershed_Lake_delieation.zip). List of the files in the example folder are following, detailed describe of each dataset is in following sectioons.  
 
