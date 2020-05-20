@@ -23,7 +23,7 @@ The toolbox can be initialized and imported by:
 from ToolboxClass import LRRT
 import os
 
-############################  Define Inputs
+############################ Define Inputs
 ### Define where the example dataset are located 
 Example_Folder = 'xxx/xxx/example_folder/'  
 
@@ -42,10 +42,11 @@ Path_Landuse           = os.path.join(example_folder, 'landuse.tif')
 Path_Roughness_landuse = os.path.join(example_folder, 'Landuse.csv')
 Path_CA_HYDAT          = os.path.join(example_folder, 'Hydat.sqlite3')
 
-############################  Initialize toolbox 
+############################ Initialize toolbox 
 RTtool=LRRT(dem_in = Path_DEM,WidDep = Path_bkf_wd,Lakefile = Path_Lake_ply,Landuse = Path_Landuse,Landuseinfo = Path_Roughness_landuse, obspoint = Path_obs_pt,OutputFolder = Output_Folder,ProjectNM = ProjectName)
 
 ```
+
 
    
 
