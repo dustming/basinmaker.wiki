@@ -153,7 +153,7 @@ RTtool.AutomatedWatershedsandLakesFilterToolset(Thre_Lake_Area_Connect = 0,Thre_
 
 <figure>
     <p align="center">
-    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/Figure add lake.png" width="70%" height="70%" />
+    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/Figure add lake.png" width="100%" height="100%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 4</b>: to do <br>
