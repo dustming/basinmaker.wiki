@@ -109,6 +109,8 @@ RTtool.Generateinputdata()
 
 ```
    
+# Define river segments and catchments without considering lakes
+
 
 
        
