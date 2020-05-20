@@ -62,6 +62,15 @@ Option 1: use input DEM as the processing extent
 ### Define processing extent 
 RTtool.Generatmaskregion()    
 ```
+<figure>
+    <p align="center">
+    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/toobox_generatemask2.png" width="100%" height="100%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 1</b>: Processing extent using DEM directly <br>
+    </figcaption>
+    </font>
+</figure>   
  
 
 ## Option 2: provide an outlet coordinate and a large DEM dataset 
@@ -84,7 +93,7 @@ RTtool.Generatmaskregion(OutletPoint = OutletPointxy)
     <img src="https://github.com/dustming/RoutingTool/wiki/Figures/Figure_mask_1.png" width="100%" height="100%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 1</b>: Processing extent using large DEM and an outlet coordinate <br>
+    <figcaption width="50%"> <b>Figure 2</b>: Processing extent using large DEM and an outlet coordinate <br>
     </figcaption>
     </font>
 </figure>    
