@@ -98,7 +98,17 @@ RTtool.Generatmaskregion(OutletPoint = OutletPointxy)
     </font>
 </figure>    
 
+# Preprocessing inputs data
 
+The extent of input datasets needed by the Toolbox is normally global or continental. In the preprocessing step the toolbox will: 1) automatically crop all input datasets with the ***processing extent*** defined in previous step; 2) Resample raster inputs to match the extent and the resolution of DEM dataset; and 3) Transfer cropped vector inputs into raster datasets with the same extent and the resolution of the DEM dataset.  
+
+```
+############################Preprocessing inputs data
+
+RTtool.Generateinputdata()
+
+```
+   
 
 
        
