@@ -79,7 +79,15 @@ OutletPointxy = [-92.387,49.09]
 ### Define processing extent 
 RTtool.Generatmaskregion(OutletPoint = OutletPointxy)    
 ```
-   
+<figure>
+    <p align="center">
+    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/Figure_mask_1.png" width="100%" height="100%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 1</b>: Processing extent using large DEM and an outlet coordinate <br>
+    </figcaption>
+    </font>
+</figure>    
 
 
 
