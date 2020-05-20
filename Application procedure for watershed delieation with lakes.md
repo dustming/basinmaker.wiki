@@ -134,10 +134,30 @@ RTtool.WatershedDiscretizationToolset(accthresold = accthres)
 </figure> 
 
 
-# Generating add lakes into the routing network
+# Add lakes into the routing network
 
-In this steps, Toolbox will first divide lakes into the Connected lakes and None connected lakes. Connected lakes are lakes that are connected by the river system defined in previous step, while None connected lakes are lakes that do not connected by the river system defined in previous step, but water release from the lake will contribute to the watershed outlet. Then toolbox will selected connected lakes and none connected lakes with user provided lake area thresholds for connected lakes and none connected lakes, respectively.           
+In this steps, Toolbox will first divide lakes into the Connected lakes and None connected lakes. Connected lakes are lakes that are connected by the river system defined in previous step, while None connected lakes are lakes that do not connected by the river system defined in previous step, but water release from the lake will contribute to the watershed outlet. Then toolbox will selected connected lakes and none connected lakes with user provided lake area thresholds for connected lakes and none connected lakes, respectively. 
+          
+```
+############################Add lakes into the routing network 
 
+### define lake area thresthold for connected lakes 
+Thresthold_Lake_Area_Connect = 0 
 
+### define lake area thresthold for connected lakes 
+Thresthold_Lake_Area_Connect = 0.1
 
+#### Add lakes
+RTtool.AutomatedWatershedsandLakesFilterToolset(Thre_Lake_Area_Connect = 0,Thre_Lake_Area_nonConnect = 0.1)
+```
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/Figure add lake.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 4</b>: to do <br>
+    </figcaption>
+    </font>
+</figure> 
 
