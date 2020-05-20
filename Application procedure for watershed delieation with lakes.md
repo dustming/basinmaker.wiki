@@ -109,8 +109,19 @@ RTtool.Generateinputdata()
 
 ```
    
-# Define river segments and catchments without considering lakes
+# Generating river segments and catchments without considering lakes
 
+In this step, the toolbox will generate river segments and catchments without considering lakes. A user specified flow accumulation thresthold is needed. The larger flow accumulation you provided, the coarser catchments and river system will be generated.  
+
+```
+############################Generating river segments and catchments without considering lakes
+
+### Define flow accumulation thresthold
+accthres = 500 
+
+### Generating river segments and catchments without considering
+RTtool.WatershedDiscretizationToolset(accthresold = accthres)
+```
 
 
        
