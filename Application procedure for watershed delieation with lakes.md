@@ -1,6 +1,6 @@
 # Required inputs dataset
 
-To delineate watershed with lakes, following dataset are needed and An example of input dataset for a small watershed can be downloaded [here](https://github.com/dustming/RoutingTool/wiki/Files/Example_Watershed_Lake_delieation.zip): 
+To delineate watershed with lakes, following dataset are needed and an example of input dataset for a small watershed can be downloaded [here](https://github.com/dustming/RoutingTool/wiki/Files/Example_Watershed_Lake_delieation.zip): 
 
 - **DEM**:   A hydrologically consistent DEM is preferred here. For example, global hydrologically consistent DEM dataset [HydroSHEDS](https://www.hydrosheds.org/) and [MERIT](http://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_DEM/). DEM dataset prefer to be in ".tif" format and can be in any resolution and spatial coordinate system. The extent of the DEM can be either larger than the extent of the target watershed or the same as the extent of the target watershed. ***Correspond to "merit_dem_big.tif" or "merit_dem_big.tif" in the example dataset.*** 
 
@@ -13,6 +13,28 @@ To delineate watershed with lakes, following dataset are needed and An example o
 - **Landuse raster**, a landuse raster which will be used to estimate the floodplain roughness coefficient. Preferred to be the same resolution and the same coordinate system as DEM. ***Correspond to "landuse.tif" in the example dataset.***
 
 - **Roughness landuse table**, It is a table describe the floodplain roughness coefficient correspond to a given landuse type. The table should have two columns: ***RasterV*** and ***MannV***. ***RasterV*** is the landuse value in the landuse raster for each land use type and the ***MannV*** is the roughness coefficient value for each landuse type. ***Correspond to "Landuse.csv" in the example dataset.***
+
+- **Streamflow database**, the toolbox can automatically download streamflow observation data from USGS website or automatically read streamflow data from a HYDAT database for Canadian gauges. The [***'Hydat.sqlite3'***](https://collaboration.cmc.ec.gc.ca/cmc/hydrometrics/www/) is needed if Canadian streamflow observation is needed. 
+
+# Import and Initialize the routing toolbox
+The toolbox can be initialized and imported by: 
+```
+from ToolboxClass import LRRT
+import os
+
+### Define where the example dataset are located 
+Example_Folder = 'xxx/xxx/example_folder/'  
+
+### Define where output should be saved
+Output_Folder  =  'xxx/xxx/output/' 
+
+### Define a project name 
+ProjectName = 'Project Name'
+
+
+
+
+```
 
    
 
