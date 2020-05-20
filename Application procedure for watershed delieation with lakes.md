@@ -19,11 +19,13 @@ To delineate watershed with lakes, following dataset are needed:
 
 - **Lake polygons**:   The lake polygon should be in ESRI shp format. Follow attributes needs to be include in the lake polygon shpfile: 1) ***Hylak_id***, the unique Id of each lake within the lake polygon shpfile; 2) ***Lake_type***, type of the lake should be integer; 3) ***Vol_total***, the volume of the lake in km<sup>3</sup>; 4) ***Depth_avg***, the average depth of the lake in m; 5) ***Lake_area***, the area of the lake in km<sup>2</sup>. The Lake polygons can be obtained from [HydroLAKE database]((https://www.hydrosheds.org/)) and all required attribute are included. To use lake polygon from other source, required attributes need to be added into the attribute table.    
 
-- **Observation point file**: This is a point files indicate the location of the streamflow observation guages. Following attribute needs to be included in this files: 1) ***STATION_NU***, the name of the observation guage; 2) ***Obs_ID***, the observation guage ID, which is a unique number assigned to each gauge; 3) ***DA_obs***, Observed drainage area in km<sup>2</sup>; and 4) ***SRC_obs***, the source of the observation guage, 'CA' for guage in Canada and 'US' for observation gauge in United States.
+- **Observation point file**: This is a point files indicate the location of the streamflow observation gauges. Following attribute needs to be included in this files: 1) ***STATION_NU***, the name of the observation guage; 2) ***Obs_ID***, the observation guage ID, which is a unique number assigned to each gauge; 3) ***DA_obs***, Observed drainage area in km<sup>2</sup>; and 4) ***SRC_obs***, the source of the observation gauges, 'CA' for gauges in Canada and 'US' for observation gauge in United States.
 
-- **Stream shpfile for Banfull width, depth and discharge**, It is a line shpfile indicate river segments. The Bankfull width, depth and discharge for each river segment is stored in the attribute of this line shpfile. 1)  ***WIDTH***, is the bankfull width in m; 2) ***DEPTH***, is the Bankfull depth in m; 3) ***Q_Mean***, is the annual mean discharge in m<sup>3</sup>/s. Correspond to "narivs_new_b5.shp" in the example folder. 
+- **Stream shpfile for Bankfull width, depth and discharge**, It is a line shpfile indicate river segments. The Bankfull width, depth and discharge for each river segment is stored in the attribute of this line shpfile. 1)  ***WIDTH***, is the Bankfull width in m; 2) ***DEPTH***, is the Bankfull depth in m; 3) ***Q_Mean***, is the annual mean discharge in m<sup>3</sup>/s. Correspond to "narivs_new_b5.shp" in the example folder. 
 
--    
+- **Landuse raster**, a landuse raster which will be used to estimate the floodplain roughness coefficient. Preferred to be the same resolution and the same coordinate system as DEM. 
+
+- **Roughness landuse table**, It is a table describe the floodplain roughness coefficient correspond to a given landuse type. The table should have two columns: ***RasterV*** and ***MannV***. ***RasterV*** is the landuse value in the landuse raster for each land use type and the ***MannV*** is the roughness coefficient value for each landuse type.   
 
 
 
