@@ -136,7 +136,7 @@ RTtool.WatershedDiscretizationToolset(accthresold = accthres)
 
 # Generating add lakes into the routing network
 
-In this steps, Toolbox will first divide lakes into the Connected lakes and None connected lakes. Connected lakes are lakes that are connected by the river system defined in previous step, while None connected lakes are lakes that do not connected by the river system defined in previous step, but water release from the lake will contribute to the watershed outlet.         
+In this steps, Toolbox will first divide lakes into the Connected lakes and None connected lakes. Connected lakes are lakes that are connected by the river system defined in previous step, while None connected lakes are lakes that do not connected by the river system defined in previous step, but water release from the lake will contribute to the watershed outlet. Then toolbox will selected connected lakes and none connected lakes with user provided lake area thresholds for connected lakes and none connected lakes, respectively.           
 
 
 
