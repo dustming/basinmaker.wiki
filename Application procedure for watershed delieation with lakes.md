@@ -48,7 +48,7 @@ RTtool=LRRT(dem_in = Path_DEM,WidDep = Path_bkf_wd,Lakefile = Path_Lake_ply,Land
 ```
 
 # Define the processing extent
-After import and initialize the toolbox, the first step is to define the processing extent. The processing extent is a region within which the toolbox will processing data and generate lake river routing networks. The processing extent can be defined in two different ways: 1) using the extent of the input dem as the  processing extent; and 2) provide a outlet coordinate, then the toolbox will generate the drainage area controlled by this coordinate and using this as the  processing extent (Figure 1).
+After import and initialize the toolbox, the first step is to define the processing extent. The processing extent is a region within which the toolbox will processing data and generate lake river routing networks. The processing extent can be defined in two different ways: 1) using the extent of the input dem as the  processing extent (Figure 1); and 2) provide a outlet coordinate, then the toolbox will generate the drainage area controlled by this coordinate and using this as the  processing extent (Figure 2).
 
 ## Option 1: use input DEM as the processing extent
 
