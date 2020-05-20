@@ -16,7 +16,7 @@ To delineate watershed with lakes, following dataset are needed and an example o
 
 - **Streamflow database**, the toolbox can automatically download streamflow observation data from USGS website for US gauges or automatically read streamflow data from a HYDAT database for Canadian gauges. The [***'Hydat.sqlite3'***](https://collaboration.cmc.ec.gc.ca/cmc/hydrometrics/www/) is needed if Canadian streamflow observation is needed. 
 
-# Import and Initialize the routing toolbox
+# Import and initialize the routing toolbox
 The toolbox can be initialized and imported by: 
 ```
 ############################ Import toolbox
@@ -47,6 +47,10 @@ RTtool=LRRT(dem_in = Path_DEM,WidDep = Path_bkf_wd,Lakefile = Path_Lake_ply,Land
 
 ```
 
+# Define the region of interest
+
+The region of interest is the extent o
+The region of the interest can be defined in two different ways: 1) using the extent of the input dem as the region of the interest; and 2) provide a outlet coordinate, then the toolbox will generate the drainage area controlled by this coordinate and using this as the region of interest.    
 
    
 
