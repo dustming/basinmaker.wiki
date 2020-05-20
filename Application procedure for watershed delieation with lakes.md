@@ -125,7 +125,7 @@ RTtool.WatershedDiscretizationToolset(accthresold = accthres)
 
 <figure>
     <p align="center">
-    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/toobox_cat_nolake.png" width="50%" height="50%" />
+    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/toobox_cat_nolake.png" width="40%" height="40%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 3</b>: Generated catchments (Colored polygons) and river segments (colored lines) by toolbox without considering lakes <br>
