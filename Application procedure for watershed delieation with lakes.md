@@ -12,7 +12,9 @@ To delineate watershed with lakes, following dataset are needed and An example o
 
 - **Landuse raster**, a landuse raster which will be used to estimate the floodplain roughness coefficient. Preferred to be the same resolution and the same coordinate system as DEM. ***Correspond to "landuse.tif" in the example dataset.***
 
-- **Roughness landuse table**, It is a table describe the floodplain roughness coefficient correspond to a given landuse type. The table should have two columns: ***RasterV*** and ***MannV***. ***RasterV*** is the landuse value in the landuse raster for each land use type and the ***MannV*** is the roughness coefficient value for each landuse type. ***Correspond to "Landuse.csv" in the example dataset.***   
+- **Roughness landuse table**, It is a table describe the floodplain roughness coefficient correspond to a given landuse type. The table should have two columns: ***RasterV*** and ***MannV***. ***RasterV*** is the landuse value in the landuse raster for each land use type and the ***MannV*** is the roughness coefficient value for each landuse type. ***Correspond to "Landuse.csv" in the example dataset.***
+
+   
 
 
 
