@@ -12,16 +12,18 @@ To delineate watershed with lakes, following dataset are needed and an example o
 
 - **Landuse raster**, a landuse raster which will be used to estimate the floodplain roughness coefficient. Preferred to be the same resolution and the same coordinate system as DEM. ***Correspond to "landuse.tif" in the example dataset.***
 
-- **Roughness landuse table**, It is a table describe the floodplain roughness coefficient correspond to a given landuse type. The table should have two columns: ***RasterV*** and ***MannV***. ***RasterV*** is the landuse value in the landuse raster for each land use type and the ***MannV*** is the roughness coefficient value for each landuse type. ***Correspond to "Landuse.csv" in the example dataset.***
+- **Landuse roughness  table**, It is a table describe the floodplain roughness coefficient correspond to a given landuse type. The table should have two columns: ***RasterV*** and ***MannV***. ***RasterV*** is the landuse value in the landuse raster for each land use type and the ***MannV*** is the roughness coefficient value for each landuse type. ***Correspond to "Landuse.csv" in the example dataset.***
 
 - **Streamflow database**, the toolbox can automatically download streamflow observation data from USGS website for US gauges or automatically read streamflow data from a HYDAT database for Canadian gauges. The [***'Hydat.sqlite3'***](https://collaboration.cmc.ec.gc.ca/cmc/hydrometrics/www/) is needed if Canadian streamflow observation is needed. 
 
 # Import and Initialize the routing toolbox
 The toolbox can be initialized and imported by: 
 ```
+############################ Import toolbox
 from ToolboxClass import LRRT
 import os
 
+############################  Define Inputs
 ### Define where the example dataset are located 
 Example_Folder = 'xxx/xxx/example_folder/'  
 
@@ -31,8 +33,17 @@ Output_Folder  =  'xxx/xxx/output/'
 ### Define a project name 
 ProjectName = 'Project Name'
 
+###Define path to input files 
+Path_DEM               = os.path.join(example_folder, 'merit_dem_big.tif')
+Path_Lake_ply          = os.path.join(example_folder, 'HyLake.shp')
+Path_obs_pt            = os.path.join(example_folder, 'obsfinal.shp')
+Path_bkf_wd            = os.path.join(example_folder, 'narivs_new_b5.shp')
+Path_Landuse           = os.path.join(example_folder, 'landuse.tif')
+Path_Roughness_landuse = os.path.join(example_folder, 'Landuse.csv')
+Path_CA_HYDAT          = os.path.join(example_folder, 'Hydat.sqlite3')
 
-
+############################  Initialize toolbox 
+RTtool=LRRT(dem_in = Path_DEM,WidDep = Path_bkf_wd,Lakefile = Path_Lake_ply,Landuse = Path_Landuse,Landuseinfo = Path_Roughness_landuse, obspoint = Path_obs_pt,OutputFolder = Output_Folder,ProjectNM = ProjectName)
 
 ```
 
