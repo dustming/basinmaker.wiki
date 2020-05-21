@@ -164,7 +164,8 @@ RTtool.AutomatedWatershedsandLakesFilterToolset(Thre_Lake_Area_Connect = 0,Thre_
 </figure> 
 
 
-# Calculate Routing parameters
+# Calculate routing parameters
+
 Routing parameters for each catchments showed in Figure 4B and Figure 4C will be calculated. Routing related parameters calculated for catchments in Figure 4B can be found [here](To do....) and Routing related parameters calculated for catchment in Figure 4C can be found [here](To do.....). To calculate catchment area, river length, and slope etc, user need to specify a projected coordinate system. The toolbox will calculate length and area related parameters under this coordinate system.   
 
 ```
