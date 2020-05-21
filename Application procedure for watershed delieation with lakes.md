@@ -125,7 +125,7 @@ RTtool.WatershedDiscretizationToolset(accthresold = accthres)
 
 <figure>
     <p align="center">
-    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/toobox_cat_nolake.png" width="40%" height="40%" />
+    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/toobox_cat_nolake.png" width="50%" height="50%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 3</b>: Generated catchments (Colored polygons) and river segments (colored lines) by toolbox without considering lakes <br>
@@ -157,7 +157,6 @@ RTtool.AutomatedWatershedsandLakesFilterToolset(Thre_Lake_Area_Connect = 0,Thre_
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 4</b>: A) Connected lakes (colored polygon except blue polygon) and none connected lakes (blue polygon) in the domain. B) Polygon with black boundary are catchments generated after added connected lakes; Catchments in the same color means they are covered by the same lake. Catchment with no color means they are not covered by lakes. C) Blue polygons are extent of none connected lakes, while the yellow green polygon are drainage area controlled by each lakes.<br>
-    
     </figcaption>
     </font>
 </figure> 
