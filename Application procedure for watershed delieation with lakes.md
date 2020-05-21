@@ -47,6 +47,7 @@ RTtool=LRRT(dem_in = Path_DEM,WidDep = Path_bkf_wd,Lakefile = Path_Lake_ply,Land
 
 ```
 
+
 # Define the processing extent
 After import and initialize the toolbox, the first step is to define the processing extent. The processing extent is a region within which the toolbox will processing data and generate lake river routing networks. The processing extent can be defined in two different ways: 1) using the extent of the input dem as the  processing extent (Figure 1); and 2) provide a outlet coordinate, then the toolbox will generate the drainage area controlled by this coordinate and using this as the  processing extent (Figure 2).
 
@@ -98,6 +99,7 @@ RTtool.Generatmaskregion(OutletPoint = OutletPointxy)
     </font>
 </figure>    
 
+
 # Preprocessing inputs data
 
 The extent of input datasets needed by the Toolbox is normally global or continental. In the preprocessing step the toolbox will: 1) automatically crop all input datasets with the ***processing extent*** defined in previous step; 2) Resample raster inputs to match the extent and the resolution of DEM dataset; and 3) Transfer cropped vector inputs into raster datasets with the same extent and the resolution of the DEM dataset.  
@@ -136,7 +138,7 @@ RTtool.WatershedDiscretizationToolset(accthresold = accthres)
 
 # Add lakes into the routing network
 
-In this steps, Toolbox will first divide lakes into the Connected lakes and None connected lakes. Connected lakes are lakes that are connected by the river system defined in previous step, while None connected lakes are lakes that do not connected by the river system defined in previous step, but water release from the lake will contribute to the watershed outlet. Then toolbox will selected connected lakes and none connected lakes with user provided lake area thresholds for connected lakes and none connected lakes, respectively. 
+In this steps, Toolbox will first divide lakes into the Connected lakes and None connected lakes (Figure 4A). Connected lakes are lakes that are connected by the river system defined in previous step, while None connected lakes are lakes that do not connected by the river system defined in previous step, but water release from the lake will contribute to the watershed outlet. Then the toolbox will selected connected lakes and none connected lakes with user provided lake area thresholds. Only lakes with lake area larger than these thresholds will be processed and added into the routing network. 
           
 ```
 ############################Add lakes into the routing network 
@@ -145,7 +147,7 @@ In this steps, Toolbox will first divide lakes into the Connected lakes and None
 Thresthold_Lake_Area_Connect = 0 
 
 ### define lake area thresthold for connected lakes 
-Thresthold_Lake_Area_Connect = 0.1
+Thresthold_Lake_Area_none_Connect = 0
 
 #### Add lakes
 RTtool.AutomatedWatershedsandLakesFilterToolset(Thre_Lake_Area_Connect = 0,Thre_Lake_Area_nonConnect = 0.1)
