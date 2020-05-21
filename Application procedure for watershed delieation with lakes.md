@@ -136,12 +136,12 @@ RTtool.WatershedDiscretizationToolset(accthresold = accthres)
 </figure> 
 
 
-# Add lakes into the routing network
+# Add lakes into the routing network-Part1
 
-In this steps, Toolbox will first divide lakes into the Connected lakes and None connected lakes (Figure 4A). Connected lakes are lakes that are connected by the river system defined in previous step, while None connected lakes are lakes that do not connected by the river system defined in previous step, but water release from the lake will contribute to the watershed outlet. Then the toolbox will selected connected lakes and none connected lakes with user provided lake area thresholds. Only lakes with lake area larger than these thresholds will be processed and added into the routing network. 
+In this steps, Toolbox will first divide lakes into the Connected lakes and None connected lakes (Figure 4A). Connected lakes are lakes that are connected by the river system defined in previous step, while None connected lakes are lakes that do not connected by the river system defined in previous step, but water release from the lake will contribute to the watershed outlet. Then the toolbox will selected connected lakes and none connected lakes with user provided lake area thresholds. Only lakes with lake area larger than these thresholds will be processed and added into the routing network. Catchments after add connected lakes into the routing network(Part1) is showed in Figure 4B. Each outlet and inlet of connected lakes is a catchment outlet (Figure 4A and Figure 4B). At the same time, when a lake covering multiple river reaches, this lake is represented by several catchments (catchments with the same color). Further step will merge these catchment, so each connected lakes will be represented by one lake catchments. For each none connected lakes, a none connected lake catchment will be generated for each none connected lakes (Figure 4C). Again, further step will merge these none connected lake catchment in the routing network showed in Figure 4B.    
           
 ```
-############################Add lakes into the routing network 
+############################Add lakes into the routing network-Part1 
 
 ### define lake area thresthold for connected lakes 
 Thresthold_Lake_Area_Connect = 0 
