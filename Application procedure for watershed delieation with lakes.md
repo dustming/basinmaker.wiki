@@ -153,10 +153,11 @@ RTtool.AutomatedWatershedsandLakesFilterToolset(Thre_Lake_Area_Connect = 0,Thre_
 
 <figure>
     <p align="center">
-    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/Figure_add_lake.png" width="100%" height="100%" />
+    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/Figureaddlake.png" width="100%" height="100%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 4</b>: A) Connected lakes (colored polygon except blue) and none connected lakes (blue polygon) in the domain. B) Catchments after added connected lakes. Catchment in write is the none lake catchments means this catchment is not overlay by lake, and catchment in each color means these catchment are covered by correspond lakes with the same color showed in A).  <br>
+    <figcaption width="50%"> <b>Figure 4</b>: A) Connected lakes (colored polygon except blue polygon) and none connected lakes (blue polygon) in the domain. B) Polygon with black boundary are catchments generated after added connected lakes; Polygon with gray boundary indicate the extent of connected lakes. Catchments in the same color means they are covered by the same lake. Catchment with no color means they are not covered by lakes. C) Blue polygons are extent of none connected lakes, while the yellow green polygon are drainage area controlled by each lakes.<br>
+    
     </figcaption>
     </font>
 </figure> 
