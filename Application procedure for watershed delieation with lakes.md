@@ -180,7 +180,7 @@ Routing related parameters for each catchments showed in Figure 4B will be calcu
 | BkfWidth  	| The bankfull width of the catchment                                                                                  	| m      	|
 | BkfDepth  	| The bankfull depth of the catchment                                                                                  	| m      	|
 | Q_Mean    	| The annual averaged discharge                                                                                        	| m3/s   	|
-| IsLake    	| -9999 catchment is not a lake catchment; 1 catchemnt with a connected   lake; 2 catchment with a none connected lake 	| -      	|
+| IsLake    	| -9999 catchment is not a lake catchment; 1 catchment with a connected   lake; 2 catchment with a none connected lake 	| -      	|
 | HyLakeId  	| The lake ID                                                                                                          	| -      	|
 | LakeVol   	| The lake volume                                                                                                      	| km3    	|
 | LakeDepth 	| The lake depth                                                                                                       	| m      	|
@@ -194,11 +194,11 @@ Routing related parameters for each catchments showed in Figure 4B will be calcu
 | Seg_ID    	| The unique ID of each river   reach                                                                                  	| -      	|
 | Seg_order 	| The unique ID of each river   segment in each river reach                                                            	| -      	|
 | Max_DEM   	| the maximum elevation along the   river segment                                                                      	| m      	|
-| Min_DEM   	| the minmum elevation along the   river segment                                                                       	| m      	|
-| IsObs     	| > 0, means the catchment is has a streamflow obervation gauge                                                        	| -      	|
-| DA_Obs    	| Oberved streamflow guage   drainage area                                                                             	| km2    	|
+| Min_DEM   	| the minimum  elevation along the   river segment                                                                       	| m      	|
+| IsObs     	| > 0, means the catchment is has a streamflow observation gauge                                                        	| -      	|
+| DA_Obs    	| Observed streamflow gauge   drainage area                                                                             	| km2    	|
 | DA_error  	| Percentage of drainage area   error for a given gauge                                                                	| %      	|
-| Obs_NM    	| The obervation gauge name                                                                                            	| -      	|
+| Obs_NM    	| The observation gauge name                                                                                            	| -      	|
 | SRC_obs   	| Source of the streamflow   observation guages. CA: Canada WSC gauge; US, USGS gauges                                 	| -      	|
 | INSIDE_X  	| The longitude of the center of the catchment                                                                         	| degree 	|
 | INSIDE_Y  	| The latitude of the center of   the catchment                                                                        	| degree 	|
