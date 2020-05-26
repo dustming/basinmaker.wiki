@@ -218,6 +218,15 @@ RTtool.RoutingNetworkTopologyUpdateToolset_riv(projection = user_projection)
 # Define Final Catchment
 In this step, catchments in Figure 4B covered by the same connected lake will be merged into one catchment (Figure 4C). All routing related parameters will be updated. 
 
+
+```
+############################Generate final catchments
+
+RTtool.Define_Final_Catchment()
+
+```
+
+
  
 
 
