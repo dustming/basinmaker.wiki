@@ -111,9 +111,9 @@ RTtool.Generateinputdata()
 
 ```
    
-# Generating river segments and catchments without considering lakes
+# Generating predefined river system and catchments without considering lakes
 
-In this step, the toolbox will generate river segments and catchments without considering lakes. A user specified flow accumulation thresthold is needed. The larger flow accumulation you provided, the coarser catchments and river system will be generated.  
+In this step, the toolbox will generate predefined river system and catchments without considering lakes. A user specified flow accumulation thresthold is needed. The larger flow accumulation you provided, the coarser catchments and river system will be generated.  
 
 ```
 ############################Generating river segments and catchments without considering lakes
@@ -130,7 +130,7 @@ RTtool.WatershedDiscretizationToolset(accthresold = accthres)
     <img src="https://github.com/dustming/RoutingTool/wiki/Figures/toobox_cat_nolake.png" width="50%" height="50%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 3</b>: Generated catchments (Colored polygons) and river segments (colored lines) by toolbox without considering lakes <br>
+    <figcaption width="50%"> <b>Figure 3</b>: Generated catchments and predefined river system by the toolbox without considering lakes <br>
     </figcaption>
     </font>
 </figure> 
