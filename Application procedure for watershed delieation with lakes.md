@@ -158,7 +158,7 @@ RTtool.AutomatedWatershedsandLakesFilterToolset(Thre_Lake_Area_Connect = 0,Thre_
     <img src="https://github.com/dustming/RoutingTool/wiki/Figures/Figureaddlake.png" width="100%" height="100%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 4</b>: A) Connected lakes (colored polygon except blue polygon) and none connected lakes (blue polygon) in the domain. B) Polygon with black boundary are catchments generated after added connected lakes; Catchments in the same color means they are covered by the same lake. Catchment with no color means they are not covered by lakes. C) Blue polygons are extent of none connected lakes, while the yellow green polygon are drainage area controlled by each lakes.<br>
+    <figcaption width="50%"> <b>Figure 4</b>: A) Predefined river network, connected lakes and none connected lakes. B) Polygons are catchments generated after ***Add lakes into the routing network-Part1***; C) Polygons are catchments generated after ***Define Final Catchment*** .<br>
     </figcaption>
     </font>
 </figure> 
