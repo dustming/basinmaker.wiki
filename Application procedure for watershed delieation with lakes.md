@@ -116,7 +116,7 @@ RTtool.Generateinputdata()
 In this step, the toolbox will generate predefined river system and catchments without considering lakes. A user specified flow accumulation thresthold is needed. The larger flow accumulation you provided, the coarser catchments and river system will be generated.  
 
 ```
-############################Generating river segments and catchments without considering lakes
+############################Generating river network and catchments without considering lakes
 
 ### Define flow accumulation thresthold
 accthres = 500 
@@ -138,7 +138,9 @@ RTtool.WatershedDiscretizationToolset(accthresold = accthres)
 
 # Add lakes into the routing network-Part1
 
-In this steps, Toolbox will first divide lakes into the Connected lakes and None connected lakes (Figure 4A). Connected lakes are lakes that are connected by the river system defined in previous step, while None connected lakes are lakes that do not connected by the river system defined in previous step, but water release from the lake will contribute to the watershed outlet. Then the toolbox will selected connected lakes and none connected lakes with user provided lake area thresholds. Only lakes with lake area larger than these thresholds will be processed and added into the routing network. Catchments after add connected lakes into the routing network(Part1) is showed in Figure 4B. Each outlet and inlet of connected lakes is a catchment outlet (Figure 4A and Figure 4B). At the same time, when a lake covering multiple river reaches, this lake is represented by several catchments (catchments with the same color). Further step will merge these catchment, so each connected lakes will be represented by one lake catchments. For each none connected lakes, a none connected lake catchment will be generated for each none connected lakes (Figure 4C). Again, further step will merge these none connected lake catchment in the routing network showed in Figure 4B.    
+In this step, first, lakes within the drainage area will be divided into two categories: 1) lakes that are connected by the predefined river network in previous step and 2) lakes that are not connected by the predefined river network (Figure 4A). Then the toolbox will selected connected lakes and none connected lakes using user provided lake area thresholds for connected lake and none connected lake, respectively. Only lakes with lake area larger than these thresholds will be processed and added into the routing network. Catchments generated in this step is showed in Figure 4B. All lake's inlets and outets are presented as catchment outlet (Figure 4B). 
+
+Catchments after add connected lakes into the routing network(Part1) is showed in Figure 4B. Each outlet and inlet of connected lakes is a catchment outlet (Figure 4A and Figure 4B). At the same time, when a lake covering multiple river reaches, this lake is represented by several catchments (catchments with the same color). Further step will merge these catchment, so each connected lakes will be represented by one lake catchments. For each none connected lakes, a none connected lake catchment will be generated for each none connected lakes (Figure 4C). Again, further step will merge these none connected lake catchment in the routing network showed in Figure 4B.    
           
 ```
 ############################Add lakes into the routing network-Part1 
