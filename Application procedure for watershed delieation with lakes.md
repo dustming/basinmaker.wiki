@@ -166,7 +166,43 @@ RTtool.AutomatedWatershedsandLakesFilterToolset(Thre_Lake_Area_Connect = 0,Thre_
 
 # Calculate routing parameters
 
-Routing related parameters for each catchments showed in Figure 4B will be calculated in this step, which can be found in [here](To do....). To calculate catchment area, river length, and slope etc, user need to specify a projected coordinate system. The toolbox will calculate length and area related parameters under this coordinate system.   
+Routing related parameters for each catchments showed in Figure 4B will be calculated in this step, which can be found in Table 1. To calculate catchment area, river length, and slope etc, user need to specify a projected coordinate system. The toolbox will calculate length and area related parameters under this coordinate system.   
+
+| Name      	| Description                                                                                                          	| Unit   	|
+|-----------	|----------------------------------------------------------------------------------------------------------------------	|--------	|
+| SubId     	| Subbasin ID                                                                                                          	| -      	|
+| DowSubId  	| Downstream subbasin ID                                                                                               	| -      	|
+| BasArea   	| Area of the catchment                                                                                                	| m2     	|
+| BasSlope  	| Averaged slope of the catchment                                                                                      	| m m-1  	|
+| BasAspect 	| Averaged aspect of the catchment                                                                                     	| degree 	|
+| RivLength 	| The length of the river within   catchment                                                                           	| m      	|
+| RivSlope  	| The river slope                                                                                                      	| m m-1  	|
+| BkfWidth  	| The bankfull width of the catchment                                                                                  	| m      	|
+| BkfDepth  	| The bankfull depth of the catchment                                                                                  	| m      	|
+| Q_Mean    	| The annual averaged discharge                                                                                        	| m3/s   	|
+| IsLake    	| -9999 catchment is not a lake catchment; 1 catchemnt with a connected   lake; 2 catchment with a none connected lake 	| -      	|
+| HyLakeId  	| The lake ID                                                                                                          	| -      	|
+| LakeVol   	| The lake volume                                                                                                      	| km3    	|
+| LakeDepth 	| The lake depth                                                                                                       	| m      	|
+| LakeArea  	| The lake area                                                                                                        	| km2    	|
+| Laketype  	| The lake type                                                                                                        	| -      	|
+| MeanElev  	| The mean elevation of the catchment                                                                                  	| m      	|
+| FloodP_n  	| The flood plain manning’s coefficient                                                                                	| -      	|
+| Ch_n      	| The channel manning’s coefficient                                                                                    	| -      	|
+| DA        	| The drainage area of this catchment                                                                                  	| m      	|
+| Strahler  	| The Strahler order of each river   reach                                                                             	| -      	|
+| Seg_ID    	| The unique ID of each river   reach                                                                                  	| -      	|
+| Seg_order 	| The unique ID of each river   segment in each river reach                                                            	| -      	|
+| Max_DEM   	| the maximum elevation along the   river segment                                                                      	| m      	|
+| Min_DEM   	| the minmum elevation along the   river segment                                                                       	| m      	|
+| IsObs     	| > 0, means the catchment is has a streamflow obervation gauge                                                        	| -      	|
+| DA_Obs    	| Oberved streamflow guage   drainage area                                                                             	| km2    	|
+| DA_error  	| Percentage of drainage area   error for a given gauge                                                                	| %      	|
+| Obs_NM    	| The obervation gauge name                                                                                            	| -      	|
+| SRC_obs   	| Source of the streamflow   observation guages. CA: Canada WSC gauge; US, USGS gauges                                 	| -      	|
+| INSIDE_X  	| The longitude of the center of the catchment                                                                         	| degree 	|
+| INSIDE_Y  	| The latitude of the center of   the catchment                                                                        	| degree 	|
+
 
 ```
 ############################Calculate Routing parameters
