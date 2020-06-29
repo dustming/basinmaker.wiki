@@ -217,29 +217,45 @@ RTtool.SelectLakes(Extracted_example_folder, Thres_Area_Conn_Lakes = Thres_Area_
 ### For example:
 
 ```
-### import routing toolbox 
-from ToolboxClass import LRRT
-import os
+########### Define folder directories,Data folder is the folder where routing product is located, and Outputfolder is the folder where to save output of the results
+Datafolder = "C:/Users/dustm/Documents/ubuntu/share/OneDrive/OneDrive - University of Waterloo/Documents/RoutingTool/Samples/Examples/Outputs1/WoodLake/"
+Outputfolder = "C:/Users/dustm/Documents/ubuntu/share/OneDrive/OneDrive - University of Waterloo/Documents/RoutingTool/Samples/Examples/Outputs1/"
 
-### Define Path to the generated lake-river routing products 
-Path_final_riv             = os.path.join(Example_folder,finalriv_info.shp)
-Path_final_riv_ply         = os.path.join(Example_folder,finalriv_info.shp)
-Non_con_lake_ply           = os.path.join(Example_folder,finalriv_info.shp)
-Con_lake_ply               = os.path.join(Example_folder,finalriv_info.shp)
-Non_con_lake_cat           = os.path.join(Example_folder,finalriv_info.shp)
+########### Define requried inputs 
+Path_Con_Lake_ply    = os.path.join(Datafolder,'Con_Lake_Ply.shp')      ### Connected lake polygons
+Path_NonCon_Lake_ply = os.path.join(Datafolder,'Non_Con_Lake_Ply.shp')  ### None connected lake polygons
+Path_final_riv_ply   = os.path.join(Datafolder,'finalriv_info_ply.shp') ### River polyline 
+Path_final_riv       = os.path.join(Datafolder,'finalriv_info.shp')     ### Catchment polygons 
+Point_of_Interest    = os.path.join(Datafolder,'obspoint.shp')          ### point of the interest
 
-### Initialize routing toolbox 
-RTtool=LRRT()
+#######################################To get routing product in the region of interest
+
+########### Define a project Name
+ProjectName = 'Select_By_Gauge_Name'
+
+########### Initialize the toolbox
+RTtool=LRRT(OutputFolder = Outputfolder,ProjectNM = ProjectName)
 
 ### find subids of observation guage 05PB009
-SubId = RTtool.Locate_subid_needsbyuser(Path_products = Path_final_riv_ply,Guage_NMS = ['05PB009'])
+SubIds = RTtool.Locate_subid_needsbyuser(Path_products = Path_final_riv_ply,Guage_NMS = ['05PB009'])
 
-### Extract Subbasins in the drainage region controlled by 
-RTtool.Select_Routing_product_based_SubId(Path_final_riv = Path_final_riv,Path_final_riv_ply = Path_final_riv_ply,Path_Con_Lake_ply = Con_lake_ply,Path_NonCon_Lake_ply=Non_con_lake_ply,Path_NonClakeinfo = Non_con_lake_cat,mostdownid = SubId)
+### Find the drainage region to this subid, and generate routing product within this drainage region 
+RTtool.Select_Routing_product_based_SubId(Path_Con_Lake_ply = Path_Con_Lake_ply,Path_NonCon_Lake_ply= Path_NonCon_Lake_ply,Path_final_riv_ply = Path_final_riv_ply, Path_final_riv = Path_final_riv, mostdownid = [SubIds[0]])
 
-### Remove river reaches with drainage area smaller than Area_Min in km2
-Extracted_example_folder = os.path.join(Datafolder,'SubId_'+str(SubId))
-RTtool.SelectLakes(Extracted_example_folder, Thres_Area_Conn_Lakes = 10 ,Thres_Area_Non_Conn_Lakes = 2, Selection_Method = 'ByArea', SelectionName = 'Lake10')
+#######################################Selected lake by area
+
+Datafolder_SubRegion = os.path.join(Outputfolder,ProjectName,'SubId_'+str(SubIds[0]))
+ProjectName = 'Selected_Lake_By_Area'
+
+########### Initialize the toolbox
+RTtool_SL=LRRT(OutputFolder = Outputfolder,ProjectNM = ProjectName)
+
+########### Select lakes by area, showed in Figure 5
+RTtool_SL.SelectLakes(Datafolder = Datafolder_SubRegion,Thres_Area_Conn_Lakes = 10,Thres_Area_Non_Conn_Lakes = 3, SelectionName = 'All')
+
+######## Define final catchment by merge lake catchment covered by the same connected lakes showed in Figure 6
+RTtool_SL.Define_Final_Catchment(Datafolder = os.path.join(Outputfolder,ProjectName,'All'))
+
 
 ```
 
@@ -251,13 +267,21 @@ The updated lake river routing network by selecting lakes is showed in following
     <img src="https://github.com/dustming/RoutingTool/wiki/Figures/postprocess_fig4.png" width="100%" height="100%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 4</b>: Updated lake river routing network after selecting lakes. The original lake river routing network before lake selection is showed in Figure 2 <br>
+    <figcaption width="50%"> <b>Figure 6</b>: Updated lake river routing network after selecting lakes. The original lake river routing network before lake selection is showed in Figure 2 <br>
     </figcaption>
     </font>
 </figure> 
 
 
- 
+<figure>
+    <p align="center">
+    <img src="https://github.com/dustming/RoutingTool/wiki/Figures/postprocess_fig4_b.png" width="100%" height="100%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 7</b>: Final routing structure after merging catchment covered by the same connected lakes showed in Figure 6 <br>
+    </figcaption>
+    </font>
+</figure> 
 
 
 
