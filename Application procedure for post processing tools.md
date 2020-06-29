@@ -187,7 +187,7 @@ The simplified routing product is showed in Figure 4 and again final routing str
     <img src="https://github.com/dustming/RoutingTool/wiki/Figures/postprocess_fig3.png" width="100%" height="100%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 5</b>: Simplify lake river routing network by remove river reaches with drainage area smaller than 100 km<sup>2</sup>. The original lake river routing network before simplification is showed in Figure 2 <br>
+    <figcaption width="50%"> <b>Figure 4</b>: Simplify lake river routing network by remove river reaches with drainage area smaller than 100 km<sup>2</sup>. The original lake river routing network before simplification is showed in Figure 2 <br>
     </figcaption>
     </font>
 </figure> 
