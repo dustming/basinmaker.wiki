@@ -117,6 +117,7 @@ sudo apt install qgis qgis-plugin-grass
 
 ```
 - Check QGIS and Grass python environment
+
 In an ubuntu system, the QGIS will be installed with system default python3. we can directly import QGIS using system default python3. 
 
 ```
@@ -125,3 +126,7 @@ python3
 >>>qgis.__file__  ### print qgis module path 
 '/usr/lib/python3/dist-packages/qgis/__init__.py'
 ```
+However, Grass is not installed in the default python3 site packages. Grass is installed at "/usr/lib/grass78", "/usr/share/qgis/grass/modules" and "usr/bin/grass". We need manually add these these pathes into the path and pythonpath. 
+'''
+
+'''
