@@ -126,7 +126,28 @@ python3
 >>>qgis.__file__  ### print qgis module path 
 '/usr/lib/python3/dist-packages/qgis/__init__.py'
 ```
-However, Grass is not installed in the default python3 site packages. Grass is installed at "/usr/lib/grass78", "/usr/share/qgis/grass/modules" and "usr/bin/grass". We need manually add these these pathes into the path and pythonpath. 
+However, Grass is not installed in the default as python3 site packages. Need to setup grass python environment by following steps.  
+a) install grass gui and grass development package 
 '''
+sudo apt install grass-gui ### install grass GUI 
+sudo apt install grass-dev ### install grass development package  
+'''
+b) load grass GUI and find path grass python modules
+'''
+grass ## to load the grass 
+### open the interactive python shell within grass GUI.
+>>>  import os 
+>>>  os.environ['PYTHONPATH']
+/usr/lib/grass78/etc/python
+>>>  os.environ['GISBASE']
+'/usr/lib/grass78'
+'''
+We need add printed PYTHONPATY and GISBASE into system enviroment variable everytime we use toolbox. 
+'''
+python3
+>>> export GISBASE='/usr/lib/grass78'
+>>> export PYTHONPATH=$PYTHONPATH:'/usr/lib/grass78/etc/python'
+>>> import grass.script as grass 
+''' 
+Now we have set up the QGIS and GRASS python enviroment.
 
-'''
