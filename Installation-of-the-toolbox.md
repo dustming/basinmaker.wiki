@@ -95,4 +95,33 @@ If everything goes on well, 'LRRT' will be successfully loaded.
 
 ## Install in Ubuntu system
 ### Installation required softwares (QGIS, GRASS and GDAL)
+- Check system default python 3 path
+```
+which python3 
+/user/bin/python3
+```
+- Install qgis with grass plugin 
+Please following the instruction from [here](https://qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu) to install qgis with grass plugin. 
+```
+sudo apt install gnupg software-properties-common
 
+wget -qO - https://qgis.org/downloads/qgis-2020.gpg.key | sudo gpg --no-default-keyring --keyring gnupg-ring:/etc/apt/trusted.gpg.d/qgis-archive.gpg --import
+
+sudo chmod a+r /etc/apt/trusted.gpg.d/qgis-archive.gpg
+
+sudo add-apt-repository "deb https://qgis.org/debian `lsb_release -c -s` main"
+
+sudo apt update
+
+sudo apt install qgis qgis-plugin-grass
+
+```
+- Check QGIS and Grass python environment
+In an ubuntu system, the QGIS will be installed with system default python3. we can directly import QGIS using system default python3. 
+
+```
+python3 
+>>>import qgis
+>>>qgis.__file__  ### print qgis module path 
+'/usr/lib/python3/dist-packages/qgis/__init__.py'
+```
