@@ -12,7 +12,7 @@ QGIS, GRASS and GDAL needs to be installed and can be dowloaded from [here](http
 
 - Required python packages 
 
-Following python packages are needed: os, sys, numpy, shutli, distutils, tempfile, copy, pandas, sqlite3 and 'grass_session'. Those packaged need to be installed into the QGIS python. Methods to install python packages in QGIS python can be found [here](https://landscapearchaeology.org/2018/installing-python-packages-in-qgis-3-for-windows/). Option 2 in this link was tested. 
+Following python packages are needed: os, sys, numpy, shutli, distutils, tempfile, copy, pandas, scipy, simpledbf, sqlite3 and 'grass_session'. Those packaged need to be installed into the QGIS python. Methods to install python packages in QGIS python can be found [here](https://landscapearchaeology.org/2018/installing-python-packages-in-qgis-3-for-windows/). Option 2 in this link was tested. 
 
 - Required GRASS addons 
 
@@ -158,3 +158,26 @@ python3
 
 Now we have set up the QGIS and GRASS python environment.
 
+## Install the needed library
+This part is the same as the procedure in the windows system. 
+
+## Install toolbox 
+Download the toolbox, and add define following system variables before using toolbox
+
+```
+export RoutingToolFolder='/home/dustming/Documents/RoutingTool-master/Toolbox_QGIS'
+export GISBASE='/usr/lib/grass78'
+export QGISPrefixPath='/usr'
+
+export PYTHONPATH=$PYTHONPATH:'/usr/lib/grass78/etc/python'
+export PYTHONPATH=$PYTHONPATH:$RoutingToolFolder
+export PYTHONPATH=$PYTHONPATH:'/usr/share/qgis/python/plugins':'/usr/share/qgis/python'
+export PYTHONPATH=$PYTHONPATH:$RoutingToolFolder/Toolbox_Common_Functions
+export PATH=$PATH:$RoutingToolFolder
+export PATH=$PATH:$RoutingToolFolder/Toolbox_Common_Functions
+```
+### test run 
+Go to tests folder and then 
+```
+python3 -m pytest test_RoutingNetworkTopologyUpdateToolset_riv
+```
