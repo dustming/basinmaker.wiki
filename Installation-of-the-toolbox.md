@@ -1,35 +1,25 @@
 
 **Table of Contents**
 
-1. [Install required softwares (QGIS, GRASS and GDAL)](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-required-softwares-(QGIS,-GRASS-and-GDAL)) 
-2. [Install required addtional packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-required-addtional-packages) 
-3. [Install Lake river routing toolbox](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-Lake-river-routing-toolbox) 
-4. [Validate the installation](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#[Validate-the-installation) 
+1. [Install in Windows system](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Windows-system)) 
+2. [Install in Ubuntu system](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
 
-
-
-## Installation required softwares (QGIS, GRASS and GDAL)
-- For windows system 
-
+## Install in Windows system
+### Installation required softwares (QGIS, GRASS and GDAL)
 QGIS, GRASS and GDAL needs to be installed and can be dowloaded from [here](https://qgis.org/en/site/forusers/download.html). QGIS 3.x standalone installation is prefered. Normally QGIS 3.x intaller will automatecally intall both Gdal and GRASS 7.x within QGSI folders. Note GRASS and GDAL is not needed for several post processing tools. 
 
-- For mac and linux system 
-
-To do....
-
-
-## Install required addtional packages
+### Install required addtional packages
 
 - Required python packages 
 
-Following python packages are needed: os, sys, numpy, shutli, distutils, tempfile, copy, pandas, sqlite3. Those packaged need to be installed into the QGIS python. Methods to install python packages in QGIS python can be found [here](https://landscapearchaeology.org/2018/installing-python-packages-in-qgis-3-for-windows/). Option 2 in this link was tested. 
+Following python packages are needed: os, sys, numpy, shutli, distutils, tempfile, copy, pandas, sqlite3 and 'grass_session'. Those packaged need to be installed into the QGIS python. Methods to install python packages in QGIS python can be found [here](https://landscapearchaeology.org/2018/installing-python-packages-in-qgis-3-for-windows/). Option 2 in this link was tested. 
 
 - Required GRASS addons 
 
-Following GRASS addon is needed 'r.accumulate', 'r.clip', 'r.stream.basins', 'r.stream.order', 'r.stream.segment', 'r.stream.snap' and 'grass_session'. Procedures to install GRASS addon can be found [here](https://grasswiki.osgeo.org/wiki/AddOns). Note GRASS and GDAL is not needed for several post processing tools.  
+Following GRASS addon is needed 'r.accumulate', 'r.clip', 'r.stream.basins', 'r.stream.order', 'r.stream.segment', 'r.stream.snap' and . Procedures to install GRASS addon can be found [here](https://grasswiki.osgeo.org/wiki/AddOns). Note GRASS and GDAL is not needed for several post processing tools.  
 
 
-## Install Lake river routing toolbox  
+### Install Lake river routing toolbox  
 
 - Download the lake river routing toolbox 
 
@@ -84,7 +74,7 @@ set QGIS_PREFIX_PATH=%OSGEO4W_ROOT:\=/%/apps/qgis
 cmd.exe    
 ```
 
-## Validate the installation
+### Validate the installation
 
 First, open a command line window and type
 
@@ -102,3 +92,7 @@ And then
 from ToolboxClass import LRRT
 ```
 If everything goes on well, 'LRRT' will be successfully loaded.
+
+## Install in Ubuntu system
+### Installation required softwares (QGIS, GRASS and GDAL)
+
