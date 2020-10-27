@@ -81,7 +81,7 @@ First, open a command line window and type
 ```
 QGIS_Toolbox.bat
 ```
-If all system variables are successfully assgined, a new command line window will pop up. Then type
+If all system variables are successfully assigned, a new command line window will pop up. Then type
 
 ```
 python
@@ -94,14 +94,14 @@ from ToolboxClass import LRRT
 If everything goes on well, 'LRRT' will be successfully loaded.
 
 ## Install in Ubuntu system
-### Installation required softwares (QGIS, GRASS and GDAL)
+### Installation required software (QGIS, GRASS, and GDAL)
 - Check system default python 3 path
 ```
 which python3 
 /user/bin/python3
 ```
 - Install qgis with grass plugin 
-Please following the instruction from [here](https://qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu) to install qgis with grass plugin. 
+Please following the instruction from [here](https://qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu) to install QGIS with GRASS plugin. 
 ```
 sudo apt install gnupg software-properties-common
 
@@ -126,16 +126,16 @@ python3
 >>>qgis.__file__  ### print qgis module path 
 '/usr/lib/python3/dist-packages/qgis/__init__.py'
 ```
-However, Grass is not installed in the default as python3 site packages. Need to setup grass python environment by following steps.  
+However, GRASS is not installed in the default as python3 site-packages. Need to setup GRASS python environment by following steps.  
 
-a) install grass gui and grass development package 
+a) install GRASS GUI and GRASS development package 
 
 ```
 sudo apt install grass-gui ### install grass GUI 
 sudo apt install grass-dev ### install grass development package  
 ```
 
-b) load grass GUI and find path grass python modules
+b) load GRASS GUI and find path grass python modules
 
 ```
 grass ## to load the grass 
@@ -147,31 +147,32 @@ grass ## to load the grass
 '/usr/lib/grass78'
 ```
 
-We need to add printed PYTHONPATY and GISBASE into the system environment variable every time we use the toolbox. 
+We need to add printed PYTHONPATH and GISBASE into the system environment variable every time we use the toolbox. 
 
 ```
+
+export GISBASE='/usr/lib/grass78'
+export PYTHONPATH=$PYTHONPATH:'/usr/lib/grass78/etc/python'
 python3
->>> export GISBASE='/usr/lib/grass78'
->>> export PYTHONPATH=$PYTHONPATH:'/usr/lib/grass78/etc/python'
 >>> import grass.script as grass 
 ```
-
-Now we have set up the QGIS and GRASS python environment.
+Now we know the key variables needed to set up the QGIS and GRASS python environment.
 
 ## Install the needed library
 This part is the same as the procedure in the windows system. 
 
 ## Install toolbox 
-Download the toolbox, and add define following system variables before using toolbox
+Download the toolbox, and define the following system variables before using toolbox
 
 ```
 export RoutingToolFolder='/home/dustming/Documents/RoutingTool-master/Toolbox_QGIS'
 export GISBASE='/usr/lib/grass78'
 export QGISPrefixPath='/usr'
 
-export PYTHONPATH=$PYTHONPATH:'/usr/lib/grass78/etc/python'
+export PYTHONPATH=$PYTHONPATH:'/usr/lib/grass78/etc/python'### folder has a grass folder
 export PYTHONPATH=$PYTHONPATH:$RoutingToolFolder
-export PYTHONPATH=$PYTHONPATH:'/usr/share/qgis/python/plugins':'/usr/share/qgis/python'
+export PYTHONPATH=$PYTHONPATH:'/usr/share/qgis/python/plugins' ## folder has db_manager and processing
+export PYTHONPATH=$PYTHONPATH:'/usr/share/qgis/python' ## folder has plugin and console 
 export PYTHONPATH=$PYTHONPATH:$RoutingToolFolder/Toolbox_Common_Functions
 export PATH=$PATH:$RoutingToolFolder
 export PATH=$PATH:$RoutingToolFolder/Toolbox_Common_Functions
