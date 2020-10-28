@@ -1,7 +1,7 @@
 
 **Table of Contents**
 
-1. [Install in Windows system](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Windows-system)) 
+1. [Install in Windows system](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Windows-system)
 2. [Install in Ubuntu system](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
 
 ## Install in Windows system
