@@ -1,8 +1,10 @@
+The BasinMaker is developed using Python3 languages and the installation of the BasinMaker itself is very simple, the hard part is to install QGIS and GRASS GIS under the same python environment since the BasinMaker using some functions from both QGIS and GRASS GIS. Thus, the content of this document will be divided into the following section: 
+1. [Install in QGIS and GRASS in different systems](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Windows-system)
+   1.1 [Install in QGIS and GRASS in Windows systems]()
+   1.2 [Install in QGIS and GRASS in Ubuntu systems]()
+   1.3 [Install in QGIS and GRASS in Graham systems]()
+2. [Install BasinMaker](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
 
-**Table of Contents**
-
-1. [Install in Windows system](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Windows-system)
-2. [Install in Ubuntu system](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
 
 ## Install in Windows system
 ### Installation required softwares (QGIS, GRASS and GDAL)
