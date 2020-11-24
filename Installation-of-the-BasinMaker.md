@@ -1,3 +1,17 @@
+## Table of content 
+1. Overview
+2. [Install QGIS and GRASS in different systems](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Windows-system)
+   
+     1.1 [Install QGIS and GRASS in Windows systems]()
+   
+     1.2 [Install QGIS and GRASS in Ubuntu systems]()
+   
+     1.3 [Install QGIS and GRASS in Graham systems]()
+
+3. [Install other depended python packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
+4. [Install BasinMaker](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
+
+# Overview
 The BasinMaker is developed using Python3 languages and the installation of the BasinMaker itself is very simple, the hard part is to install QGIS and GRASS GIS under the same python environment since the BasinMaker using some functions from both QGIS and GRASS GIS. Thus, the content of this document will be divided into the following section. A list of dependent python packages can be found in the following Table 1. And List of GRASS addons needed by the toolbox is showed in Table 2  
 Table 1 List of python packages required by BasinMaker
 | Python   packages               	| Come from 	| How to install  	|
@@ -32,16 +46,7 @@ Table 2 list of Grass addons required by BasinMaker
 | r.stream.basins 	| Section 1       	|
 | r.stream.snap   	| Section 1       	|
    
-1. [Install QGIS and GRASS in different systems](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Windows-system)
-   
-     1.1 [Install QGIS and GRASS in Windows systems]()
-   
-     1.2 [Install QGIS and GRASS in Ubuntu systems]()
-   
-     1.3 [Install QGIS and GRASS in Graham systems]()
-
-2. [Install other depended python packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
-3. [Install BasinMaker](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
+#Install QGIS and GRASS in different systems 
 
 ## Install in Windows system
 ### Installation required softwares (QGIS, GRASS and GDAL)
