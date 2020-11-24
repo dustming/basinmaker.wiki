@@ -129,15 +129,21 @@ Check if we can load the required QGIS and GRASS packages
 
 ```
 
-## Install in Ubuntu system
-### Installation required software (QGIS, GRASS, and GDAL)
-- Check system default python 3 path
+## Install QGIS and GRASS in Ubuntu systems
+### Installation of software 
+Similar to Windows, Both QGIS and GRASS can be installed at the same time by installing the QGIS with GRASS addon. The installation procedure is the following: 
+
+- Check system default python 3 path and it's version, better be python3.8. 
 ```
 which python3 
 /user/bin/python3
+python 
+[GCC 9.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
 ```
-- Install qgis with grass plugin 
-Please following the instruction from [here](https://qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu) to install QGIS with GRASS plugin. 
+- Install QGIS with grass plugin 
+Please following the instruction from [here](https://qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu) to install QGIS with the GRASS plugin. 
+
 ```
 sudo apt install gnupg software-properties-common
 
@@ -152,7 +158,8 @@ sudo apt update
 sudo apt install qgis qgis-plugin-grass
 
 ```
-- Check QGIS and Grass python environment
+
+### Setup python environment for QGIS and GRASS GIS in Windows 
 
 In an ubuntu system, the QGIS will be installed with system default python3. we can directly import QGIS using system default python3. 
 
@@ -162,7 +169,7 @@ python3
 >>>qgis.__file__  ### print qgis module path 
 '/usr/lib/python3/dist-packages/qgis/__init__.py'
 ```
-However, GRASS is not installed in the default as python3 site-packages. Need to setup GRASS python environment by following steps.  
+However, GRASS is not installed in the default as python3 site-packages. Need to setup a GRASS python environment by following steps.  
 
 a) install GRASS GUI and GRASS development package 
 
@@ -182,40 +189,34 @@ grass ## to load the grass
 >>>  os.environ['GISBASE']
 '/usr/lib/grass78'
 ```
-
-We need to add printed PYTHONPATH and GISBASE into the system environment variable every time we use the toolbox. 
-
-```
-
-export GISBASE='/usr/lib/grass78'
-export PYTHONPATH=$PYTHONPATH:'/usr/lib/grass78/etc/python'
-python3
->>> import grass.script as grass 
-```
-Now we know the key variables needed to set up the QGIS and GRASS python environment.
-
-## Install the needed library
-This part is the same as the procedure in the windows system. 
-
-## Install toolbox 
-Download the toolbox, and define the following system variables before using toolbox
+We need to add printed PYTHONPATH and GISBASE into the system and python environment variables as following: 
 
 ```
-export RoutingToolFolder='/home/dustming/Documents/RoutingTool-master/Toolbox_QGIS'
 export GISBASE='/usr/lib/grass78'
 export QGISPrefixPath='/usr'
 
-export PYTHONPATH=$PYTHONPATH:'/usr/lib/grass78/etc/python'### folder has a grass folder
-export PYTHONPATH=$PYTHONPATH:$RoutingToolFolder
+export PYTHONPATH=$PYTHONPATH:'/usr/lib/grass78/etc/python'  ### folder has a grass folder
 export PYTHONPATH=$PYTHONPATH:'/usr/share/qgis/python/plugins' ## folder has db_manager and processing
 export PYTHONPATH=$PYTHONPATH:'/usr/share/qgis/python' ## folder has plugin and console 
-export PYTHONPATH=$PYTHONPATH:$RoutingToolFolder/Toolbox_Common_Functions
-export PATH=$PATH:$RoutingToolFolder
-export PATH=$PATH:$RoutingToolFolder/Toolbox_Common_Functions
 ```
-### test run 
-Go to tests folder and then 
+### Validate the installation
+First, open a command line and then copy the modified above command line and then run the following commands. 
 ```
-python3 -m pytest test_RoutingNetworkTopologyUpdateToolset_riv
+>python
+>>>from qgis.core import *
+>>>import qgis
+>>>from qgis.analysis import QgsNativeAlgorithms
+>>>from qgis.PyQt.QtCore import *
+>>>from qgis import processing
+>>>from processing.core.Processing import Processing
+>>>from processing.tools import dataobjects
+>>>import grass.script as grass
+>>>from grass.script import array as garray
+>>>from grass.script import core as gcore
+>>>import grass.script.setup as gsetup
+>>>from grass.pygrass.modules.shortcuts import general as g
+>>>from grass.pygrass.modules.shortcuts import raster as r
+>>>from grass.pygrass.modules import Module
 ```
+
 # Install BasinMaker
