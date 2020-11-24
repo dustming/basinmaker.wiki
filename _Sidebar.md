@@ -7,6 +7,6 @@ Funded under Lake Futures project of Global Water Futures program.
 
 Table of contents:
 - [[Home]]
-- [[Installation of the toolbox]]
+- [[Installation of the BasinMaker]]
 - [[Application procedure for watershed delieation with lakes]]
 - [[Application procedure for post processing tools]]
