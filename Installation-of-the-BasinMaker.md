@@ -1,6 +1,6 @@
-## Table of content 
-1. Overview
-2. [Install QGIS and GRASS in different systems](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Windows-system)
+# Table of content 
+1. [Overview](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#overview)
+2. [Install QGIS and GRASS in different systems](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)
    
      1.1 [Install QGIS and GRASS in Windows systems]()
    
@@ -8,11 +8,15 @@
    
      1.3 [Install QGIS and GRASS in Graham systems]()
 
-3. [Install other depended python packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
-4. [Install BasinMaker](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
+3. [Install other dependent python packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
+4. [Install BasinMaker](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-BasinMaker) 
 
 # Overview
-The BasinMaker is developed using Python3 languages and the installation of the BasinMaker itself is very simple, the hard part is to install QGIS and GRASS GIS under the same python environment since the BasinMaker using some functions from both QGIS and GRASS GIS. Thus, the content of this document will be divided into the following section. A list of dependent python packages can be found in the following Table 1. And List of GRASS addons needed by the toolbox is showed in Table 2  
+The BasinMaker is developed using Python3 languages and the installation of the BasinMaker itself is very simple, the hard part is to install QGIS and GRASS GIS under the same python environment since the BasinMaker using some functions from both QGIS and GRASS GIS. A list of dependent python packages can be found in the following Table 1. And List of GRASS addons needed by the toolbox is showed in Table 2. 
+
+The installation of BasinMaker can be divided into two steps. First, install the required packages and addons listed in Table 1 and Table 2. The installation procedure for the different operating systems can be found [here](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems). Please note python3.8, QGIS 3.1x, and GRASS 7.x are preferred. The second step is to install BasinMaker itself, which can be found in [here]()
+
+   
 Table 1 List of python packages required by BasinMaker
 | Python   packages               	| Come from 	| How to install  	|
 |---------------------------------	|-----------	|-----------------	|
@@ -226,3 +230,4 @@ Go to tests folder and then
 ```
 python3 -m pytest test_RoutingNetworkTopologyUpdateToolset_riv
 ```
+#Install BasinMaker
