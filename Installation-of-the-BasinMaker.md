@@ -99,37 +99,35 @@ set QT_PLUGIN_PATH=%OSGEO4W_ROOT%\apps\qgis\qtplugins;%OSGEO4W_ROOT%\apps\qt5\pl
 set QGIS_PREFIX_PATH=%OSGEO4W_ROOT:\=/%/apps/qgis
 ```
 
-
-### Install Lake river routing toolbox  
-
-- Download the lake river routing toolbox 
-
-Download source code of the lake river routing toolbox (Toolbox_QGIS) from [here](https://github.com/dustming/RoutingTool/tree/master/Toolbox_QGIS). Put the downloaded source code in any prefered folder for example 'C:/Document/Toolbox_QGIS/'. And then add 'C:/Document/Toolbox_QGIS/' into system variables: 'PYTHONPATH' and 'Path'. 
-
-- Modify 'QGIS_Toolbox.bat' in the toolbox source code folder 
-
-An example of the 'QGIS_Toolbox.bat' is shown here, you need modify the path of each variables based on your installation of QGIS. 
-
-
-
 ### Validate the installation
 
-First, open a command line window and type
+First, open a command-line window and type, and copy the modified above command or run a .bat file that contains the above-modified commands. 
+Check if the current default python is the python from the QGIS folder.
 
 ```
-QGIS_Toolbox.bat
-```
-If all system variables are successfully assigned, a new command line window will pop up. Then type
-
-```
-python
+>where python 
+>C:\QGIS310\apps\Python37\python.exe
 ``` 
-And then 
+Check if we can load the required QGIS and GRASS packages 
 
 ```
-from ToolboxClass import LRRT
+>python
+>>>from qgis.core import *
+>>>import qgis
+>>>from qgis.analysis import QgsNativeAlgorithms
+>>>from qgis.PyQt.QtCore import *
+>>>from qgis import processing
+>>>from processing.core.Processing import Processing
+>>>from processing.tools import dataobjects
+>>>import grass.script as grass
+>>>from grass.script import array as garray
+>>>from grass.script import core as gcore
+>>>import grass.script.setup as gsetup
+>>>from grass.pygrass.modules.shortcuts import general as g
+>>>from grass.pygrass.modules.shortcuts import raster as r
+>>>from grass.pygrass.modules import Module
+
 ```
-If everything goes on well, 'LRRT' will be successfully loaded.
 
 ## Install in Ubuntu system
 ### Installation required software (QGIS, GRASS, and GDAL)
