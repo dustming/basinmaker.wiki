@@ -10,7 +10,7 @@
 
 3. [Install other dependent python packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
 4. [Install BasinMaker](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-BasinMaker) 
-
+5. [Functions from QGIS and GRASS GIS](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Functions-from-QGIS-and-GRASS-GIS)
 # Overview
 The BasinMaker is developed using Python3 languages and the installation of the BasinMaker itself is very simple, the hard part is to install QGIS and GRASS GIS under the same python environment since the BasinMaker using some functions from both QGIS and GRASS GIS. A list of dependent python packages can be found in the following Table 1. And List of GRASS addons needed by the toolbox is showed in Table 2. 
 
@@ -323,3 +323,67 @@ export PYTHONPATH=$Path_to_BasinMaker:$PYTHONPATH
 export PYTHONPATH=$Path_to_BasinMaker/Toolbox_Common_Functions:$PYTHONPATH 
 export RoutingToolFolder=$Path_to_BasinMaker
 ```
+
+#Functions from QGIS and GRASS GIS
+| Function name                         	| QGIS/GRASS 	|
+|---------------------------------------	|------------	|
+| g.region                              	| GRASS      	|
+| garray.array                          	| GRASS      	|
+| garray.array.write                    	| GRASS      	|
+| gdal:translate                        	| GRASS      	|
+| r.accumulate                          	| GRASS      	|
+| r.cross                               	| GRASS      	|
+| r.import                              	| GRASS      	|
+| r.in.gdal                             	| GRASS      	|
+| r.mapcalc                             	| GRASS      	|
+| r.mask                                	| GRASS      	|
+| r.null                                	| GRASS      	|
+| r.out.gdal                            	| GRASS      	|
+| r.pack                                	| GRASS      	|
+| r.reclass                             	| GRASS      	|
+| r.slope.aspect                        	| GRASS      	|
+| r.stats.zonal                         	| GRASS      	|
+| r.stream.basins                       	| GRASS      	|
+| r.stream.extract                      	| GRASS      	|
+| r.stream.snap                         	| GRASS      	|
+| r.to.vect                             	| GRASS      	|
+| r.unpack                              	| GRASS      	|
+| r.water.outlet                        	| GRASS      	|
+| r.watershed                           	| GRASS      	|
+| v.buffer                              	| GRASS      	|
+| v.db.addcolumn                        	| GRASS      	|
+| v.db.dropcolumn                       	| GRASS      	|
+| v.db.join                             	| GRASS      	|
+| v.db.update                           	| GRASS      	|
+| v.dissolve                            	| GRASS      	|
+| v.import                              	| GRASS      	|
+| v.out.ogr                             	| GRASS      	|
+| v.overlay                             	| GRASS      	|
+| v.pack                                	| GRASS      	|
+| v.rast.stats                          	| GRASS      	|
+| v.to.rast                             	| GRASS      	|
+| v.vect.stats                          	| GRASS      	|
+| v.what.rast                           	| GRASS      	|
+| gdal:cliprasterbymasklayer            	| QGIS       	|
+| gdal:dissolve                         	| QGIS       	|
+| gdal:polygonize                       	| QGIS       	|
+| gdal_rasterize                        	| QGIS       	|
+| native:addxyfields                    	| QGIS       	|
+| native:buffer                         	| QGIS       	|
+| native:centroids                      	| QGIS       	|
+| native:extractbyexpression            	| QGIS       	|
+| native:extractbylocation              	| QGIS       	|
+| native:fixgeometries                  	| QGIS       	|
+| native:joinattributestable            	| QGIS       	|
+| native:polygonstolines                	| QGIS       	|
+| native:reprojectlayer                 	| QGIS       	|
+| native:reprojectlayer                 	| QGIS       	|
+| QgsFeatureRequest().setFlags          	| QGIS       	|
+| QgsRasterLayer                        	| QGIS       	|
+| QgsRasterLayer.crs().authid()         	| QGIS       	|
+| QgsRasterLayer.rasterUnitsPerPixelX() 	| QGIS       	|
+| QgsVectorLayer                        	| QGIS       	|
+| QgsVectorLayer.getFeatures            	| QGIS       	|
+| QgsVectorLayer.select                 	| QGIS       	|
+| QgsVectorLayer.writeAsVectorFormat    	| QGIS       	|
+| saga:cliprasterwithpolygon            	| QGIS       	|
