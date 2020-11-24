@@ -8,7 +8,7 @@
    
      1.3 [Install QGIS and GRASS in Graham systems]()
 
-3. [Install other dependent python packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Ubuntu-system) 
+3. [Install other dependent python packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-other-dependent-python-packages) 
 4. [Install BasinMaker](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-BasinMaker) 
 5. [Functions from QGIS and GRASS GIS](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Functions-from-QGIS-and-GRASS-GIS)
 # Overview
@@ -311,6 +311,8 @@ First, open a command line and then copy the modified above command line and the
 >>>from grass.pygrass.modules.shortcuts import raster as r
 >>>from grass.pygrass.modules import Module
 ```
+# Install other dependent python packages
+For other dependent python packages, they can be installed via pip. Most of them included in python, only a few unavailable packages need to be installed. Before using pip, we need to set up the python environment for QGIS and GRASS as discussed in the previous section. Then using pip to install packages listed in Table 1. 
 
 # Install BasinMaker
 Download or clone BasinMaker repository by:
@@ -324,7 +326,7 @@ export PYTHONPATH=$Path_to_BasinMaker/Toolbox_Common_Functions:$PYTHONPATH
 export RoutingToolFolder=$Path_to_BasinMaker
 ```
 
-#Functions from QGIS and GRASS GIS
+# Functions from QGIS and GRASS GIS
 | Function name                         	| QGIS/GRASS 	|
 |---------------------------------------	|------------	|
 | g.region                              	| GRASS      	|
