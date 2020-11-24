@@ -219,4 +219,107 @@ First, open a command line and then copy the modified above command line and the
 >>>from grass.pygrass.modules import Module
 ```
 
+## Install QGIS and GRASS in Graham systems
+
+### Installation of software 
+In the Graham system, the QGIS3.1x is preinstalled and can be load directly, but unfortunately, the preinstalled GRASS is complied with different compilers and thus can not be load with QGIS at the same time. So we have to load preinstalled QGIS and then manually compile GRASS. 
+
+- Load pre-installed QGIS and setup python environment 
+```
+module load python/3.8.2 
+module load StdEnv/2020
+module load gcc/9.3.0
+module load qgis/3.10.6
+export PYTHONPATH=/cvmfs/soft.computecanada.ca/easybuild/software/2020/avx2/Compiler/gcc9/qgis/3.10.6/share/qgis/python:$PYTHONPATH
+export PYTHONPATH=/cvmfs/soft.computecanada.ca/easybuild/software/2020/avx2/Compiler/gcc9/qgis/3.10.6/share/qgis/python/plugins:$PYTHONPATH
+export LD_LIBRARY_PATH=/cvmfs/soft.computecanada.ca/easybuild/software/2020/avx2/Compiler/gcc9/qgis/3.10.6/lib:$LD_LIBRARY_PATH
+```
+At this time we will find all QGIS functions can be load successfully in python
+```
+$which python
+/cvmfs/soft.computecanada.ca/easybuild/software/2020/avx2/Core/python/3.8.2/bin/python
+$python
+>>>from qgis.core import *
+>>>import qgis
+>>>from qgis.analysis import QgsNativeAlgorithms
+>>>from qgis.PyQt.QtCore import *
+>>>from qgis import processing
+>>>from processing.core.Processing import Processing
+>>>from processing.tools import dataobjects
+```
+- Install GRASS and grass plugin 
+
+```
+mkdir $HOME/src
+mkdir $HOME/GRASS
+cd $HOME/src/
+git clone https://github.com/OSGeo/grass.git grass_master 
+git clone https://github.com/OSGeo/grass-addons grass_addon
+cd grass_master 
+./configure  --prefix=$HOME/GRASS --with-cxx --with-sqlite --with-python --with-geos  --with-gdal --without-freetype --without-fftw --with-proj
+make -j2
+make install
+##### install addons 
+export MODULE_TOPDIR=$HOME/GRASS/grass79/
+cd $HOME/src/grass_addon/grass7/raster/r.stream.basins
+make MODULE_TOPDIR=$MODULE_TOPDIR
+
+cd $HOME/src/grass_addon/grass7/raster/r.stream.snap
+make MODULE_TOPDIR=$MODULE_TOPDIR
+
+cd $HOME/src/grass_addon/grass7/raster/r.clip
+make MODULE_TOPDIR=$MODULE_TOPDIR
+
+cd $HOME/src/grass_addon/grass7/raster/r.accumulate
+make MODULE_TOPDIR=$MODULE_TOPDIR
+
+```
+### Setup python environment for QGIS and GRASS GIS in Graham
+
+```
+export PYTHONPATH=/cvmfs/soft.computecanada.ca/easybuild/software/2020/avx2/Compiler/gcc9/qgis/3.10.6/share/qgis/python:$PYTHONPATH
+export PYTHONPATH=/cvmfs/soft.computecanada.ca/easybuild/software/2020/avx2/Compiler/gcc9/qgis/3.10.6/share/qgis/python/plugins:$PYTHONPATH
+export LD_LIBRARY_PATH=/cvmfs/soft.computecanada.ca/easybuild/software/2020/avx2/Compiler/gcc9/qgis/3.10.6/lib:$LD_LIBRARY_PATH
+export QGISPrefixPath=/cvmfs/soft.computecanada.ca/easybuild/software/2020/avx2/Compiler/gcc9/qgis/3.10.6/
+export GISRC=$HOME/GRASS/grass79/demolocation/.grassrc79 
+export GISBASE=$HOME/GRASS/grass79
+export GRASSBIN=$HOME/GRASS/bin/grass79
+export PATH=/home$HOME/grass79/bin:$PATH
+export PATH=/home$HOME/grass79/scripts:$PATH 
+export PYTHONPATH=$HOME/GRASS/grass79/etc/python:$PYTHONPATH 
+export LD_LIBRARY_PATH=$HOME/GRASS/grass79/bin:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=$HOME/GRASS/grass79/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=$HOME/GRASS/grass79/scripts:$LD_LIBRARY_PATH
+
+```
+### Validate the installation
+First, open a command line and then copy the modified above command line and then run the following commands. 
+```
+>python
+>>>from qgis.core import *
+>>>import qgis
+>>>from qgis.analysis import QgsNativeAlgorithms
+>>>from qgis.PyQt.QtCore import *
+>>>from qgis import processing
+>>>from processing.core.Processing import Processing
+>>>from processing.tools import dataobjects
+>>>import grass.script as grass
+>>>from grass.script import array as garray
+>>>from grass.script import core as gcore
+>>>import grass.script.setup as gsetup
+>>>from grass.pygrass.modules.shortcuts import general as g
+>>>from grass.pygrass.modules.shortcuts import raster as r
+>>>from grass.pygrass.modules import Module
+```
+
 # Install BasinMaker
+Download or clone BasinMaker repository by:
+```
+git clone https://github.com/dustming/RoutingTool.git GIS_Toolbox 
+```
+Add the following path to system and python environment variables:
+```
+export PYTHONPATH=$Path_to_BasinMaker:$PYTHONPATH 
+export PYTHONPATH=$Path_to_BasinMaker/Toolbox_Common_Functions:$PYTHONPATH 
+export RoutingToolFolder=$Path_to_BasinMaker
+```
