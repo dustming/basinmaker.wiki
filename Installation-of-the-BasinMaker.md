@@ -45,10 +45,10 @@ Table 1 List of python packages required by BasinMaker
 Table 2 list of Grass addons required by BasinMaker
 | GRASS   ADDONS  	| How to install  	|
 |-----------------	|-----------------	|
-| r.accumulate    	| Section 1       	|
-| r.clip          	| Section 1       	|
-| r.stream.basins 	| Section 1       	|
-| r.stream.snap   	| Section 1       	|
+| r.accumulate    	| [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)        	|
+| r.clip          	| [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)        	|
+| r.stream.basins 	| [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)        	|
+| r.stream.snap   	| [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)        	|
    
 # Install QGIS and GRASS in different systems 
 
