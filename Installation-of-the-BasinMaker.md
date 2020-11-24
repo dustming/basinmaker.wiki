@@ -50,7 +50,7 @@ Table 2 list of Grass addons required by BasinMaker
 | r.stream.basins 	| Section 1       	|
 | r.stream.snap   	| Section 1       	|
    
-#Install QGIS and GRASS in different systems 
+# Install QGIS and GRASS in different systems 
 
 ## Install in Windows system
 ### Installation required softwares (QGIS, GRASS and GDAL)
@@ -230,4 +230,4 @@ Go to tests folder and then
 ```
 python3 -m pytest test_RoutingNetworkTopologyUpdateToolset_riv
 ```
-#Install BasinMaker
+# Install BasinMaker
