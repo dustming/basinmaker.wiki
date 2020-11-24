@@ -20,10 +20,10 @@ The installation of BasinMaker can be divided into two steps. First, install the
 Table 1 List of python packages required by BasinMaker
 | Python   packages               	| Come from 	| How to install  	|
 |---------------------------------	|-----------	|-----------------	|
-| qgis                            	| QGIS      	| Section 1       	|
-| qgis.core                       	| QGIS      	| Section 1       	|
-| qgis.analysis                   	| QGIS      	| Section 1       	|
-| qgis.PyQt.QtCore                	| QGIS      	| Section 1       	|
+| qgis                            	| QGIS      	| [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)       	|
+| qgis.core                       	| QGIS      	|  [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)       	|
+| qgis.analysis                   	| QGIS      	|  [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)       	|
+| qgis.PyQt.QtCore                	| QGIS      	|  [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)       	|
 | simpledbf                       	| Python    	| pip             	|
 | os                              	| Python    	| pip             	|
 | sys                             	| Python    	| pip             	|
@@ -36,11 +36,11 @@ Table 1 List of python packages required by BasinMaker
 | sqlite3                         	| Python    	| pip             	|
 | timeit                          	| Python    	| pip             	|
 | grass_session                   	| Python    	| pip             	|
-| grass.script                    	| GRASS     	| Section 1       	|
-| grass.pygrass.modules.shortcuts 	| GRASS     	| Section 1       	|
-| grass.pygrass.modules           	| GRASS     	| Section 1       	|
-| processing.core.Processing      	| GRASS     	| Section 1       	|
-| processing.tools                	| GRASS     	| Section 1       	|
+| grass.script                    	| GRASS     	|  [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)       	|
+| grass.pygrass.modules.shortcuts 	| GRASS     	|  [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)       	|
+| grass.pygrass.modules           	| GRASS     	|  [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)       	|
+| processing.core.Processing      	| GRASS     	|  [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)       	|
+| processing.tools                	| GRASS     	|  [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)       	|
 
 Table 2 list of Grass addons required by BasinMaker
 | GRASS   ADDONS  	| How to install  	|
