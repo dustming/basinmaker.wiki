@@ -1,4 +1,5 @@
-The BasinMaker is developed using Python3 languages and the installation of the BasinMaker itself is very simple, the hard part is to install QGIS and GRASS GIS under the same python environment since the BasinMaker using some functions from both QGIS and GRASS GIS. Thus, the content of this document will be divided into the following section. A list of dependent python packages can be found in the following table. 
+The BasinMaker is developed using Python3 languages and the installation of the BasinMaker itself is very simple, the hard part is to install QGIS and GRASS GIS under the same python environment since the BasinMaker using some functions from both QGIS and GRASS GIS. Thus, the content of this document will be divided into the following section. A list of dependent python packages can be found in the following Table 1. And List of GRASS addons needed by the toolbox is showed in Table 2  
+Table 1 List of python packages required by BasinMaker
 | Python   packages               	| Come from 	| How to install  	|
 |---------------------------------	|-----------	|-----------------	|
 | qgis                            	| QGIS      	| Section 1       	|
@@ -22,6 +23,14 @@ The BasinMaker is developed using Python3 languages and the installation of the 
 | grass.pygrass.modules           	| GRASS     	| Section 1       	|
 | processing.core.Processing      	| GRASS     	| Section 1       	|
 | processing.tools                	| GRASS     	| Section 1       	|
+
+Table 2 list of Grass addons required by BasinMaker
+| GRASS   ADDONS  	| How to install  	|
+|-----------------	|-----------------	|
+| r.accumulate    	| Section 1       	|
+| r.clip          	| Section 1       	|
+| r.stream.basins 	| Section 1       	|
+| r.stream.snap   	| Section 1       	|
    
 1. [Install QGIS and GRASS in different systems](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-in-Windows-system)
    
