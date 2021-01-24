@@ -1,7 +1,7 @@
 # Table of content 
-1. Install basinmaker to processing existing routing structure 
+1. [Install basinmaker to processing existing routing structure](https://github.com/dustming/basinmaker/wiki/Installation-of-the-BasinMaker#install-basinmaker-to-processing-existing-routing-structure) 
         
-2. Install basinmaker to delineate lake-river routing structure 
+2. [Install basinmaker to delineate lake-river routing structure](https://github.com/dustming/basinmaker/wiki/Installation-of-the-BasinMaker#install-basinmaker-to-delineate-lake-river-routing-structure) 
 
     2.1. [Overview](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#overview)
 
