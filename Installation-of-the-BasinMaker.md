@@ -21,6 +21,8 @@
 
 
 # Install basinmaker to processing existing routing structure
+
+
 If basinmaker is only used to processing existing routing structure like the version 2 lake river routing product, the basinmake can be worked with in the anaconda environment. It's is the clean and simplest way to use basinmker. 
 
 ## Install anaconda 
@@ -78,8 +80,18 @@ pip install pandas pytest scipy simpledbf
 * [simplify the existing lake-river routing structure by filtering lakes](https://github.com/dustming/basinmaker/tree/master/examples/simplify_existing_routing_structure_by_filter_lakes)
 
 * [define HRUs based on the existing lake-river routing structure and generate Raven model inputs](https://github.com/dustming/basinmaker/tree/master/examples/generate_hru_and_model_inputs)
+
+
+
+
+
+
+
      
 # Install basinmaker to delineate lake-river routing structure      
+
+
+
 ## Overview
 The BasinMaker is developed using Python3 languages and the installation of the BasinMaker itself is very simple, the hard part is to install QGIS and GRASS GIS under the same python environment since the BasinMaker using some functions from both QGIS and GRASS GIS. A list of dependent python packages can be found in the following Table 1. And List of GRASS addons needed by the toolbox is showed in Table 2. 
 
