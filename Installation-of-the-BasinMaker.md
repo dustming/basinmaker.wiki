@@ -70,7 +70,7 @@ conda activate basinmaker
 
 ## Install needed python packages and run following exmaples: 
 ```
-pip install pandas pytest scipy simpledbf
+pip install pandas pytest scipy simpledbf netCDF4
 
 ```
 * [extract part of existing lake river routing structure](https://github.com/dustming/basinmaker/tree/master/examples/extract_part_of_existing_lake_river_routing_structure)
