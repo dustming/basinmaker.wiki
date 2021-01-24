@@ -1,17 +1,47 @@
 # Table of content 
-1. [Overview](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#overview)
-2. [Install QGIS and GRASS in different systems](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)
-   
-     1.1 [Install QGIS and GRASS in Windows systems]()
-   
-     1.2 [Install QGIS and GRASS in Ubuntu systems]()
-   
-     1.3 [Install QGIS and GRASS in Graham systems]()
+1. Install basinmaker to processing existing routing structure 
+        
+2. Install basinmaker to delineate lake-river routing structure 
 
-3. [Install other dependent python packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-other-dependent-python-packages) 
-4. [Install BasinMaker](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-BasinMaker) 
-5. [Functions from QGIS and GRASS GIS](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Functions-from-QGIS-and-GRASS-GIS)
-# Overview
+    2.1. [Overview](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#overview)
+
+    2.2. [Install QGIS and GRASS in different systems](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)
+   
+           1.1 [Install QGIS and GRASS in Windows systems]()
+   
+           1.2 [Install QGIS and GRASS in Ubuntu systems]()
+   
+           1.3 [Install QGIS and GRASS in Graham systems]()
+
+     2.3. [Install other dependent python packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-other-dependent-python-packages) 
+
+     2.4. [Install BasinMaker](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-BasinMaker) 
+
+     2.5. [Functions from QGIS and GRASS GIS](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Functions-from-QGIS-and-GRASS-GIS)
+
+
+# Install basinmaker to processing existing routing structure
+## Install anaconda 
+The installer of anaconda can be installed from [here](https://www.anaconda.com/products/individual). Tools can be used without anaconda. If no anaconda is installed user has to manually setup QGIS python enviroment.
+
+## Create a empty python envriroment 
+If you already have installed anaconda and a python envriroment for qgis has been installed. Go to [here]().
+Open conda command line, do following 
+```
+conda create --name basinmaker
+conda activate basinmaker
+
+``` 
+## Install qgsi to this envriroment
+```
+conda install -c conda-forge qgis
+
+``` 
+
+
+     
+# Install basinmaker to delineate lake-river routing structure      
+## Overview
 The BasinMaker is developed using Python3 languages and the installation of the BasinMaker itself is very simple, the hard part is to install QGIS and GRASS GIS under the same python environment since the BasinMaker using some functions from both QGIS and GRASS GIS. A list of dependent python packages can be found in the following Table 1. And List of GRASS addons needed by the toolbox is showed in Table 2. 
 
 The installation of BasinMaker can be divided into two steps. First, install the required packages and addons listed in Table 1 and Table 2. The installation procedure for the different operating systems can be found [here](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems). Please note python3.8, QGIS 3.1x, and GRASS 7.x are preferred. The second step is to install BasinMaker itself, which can be found in [here]()
@@ -50,13 +80,13 @@ Table 2 list of Grass addons required by BasinMaker
 | r.stream.basins 	| [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)        	|
 | r.stream.snap   	| [Section 2](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)        	|
    
-# Install QGIS and GRASS in different systems 
+## Install QGIS and GRASS in different systems 
 
-## Install QGIS and GRASS in Windows system
-### Installation of software 
+### Install QGIS and GRASS in Windows system
+#### Installation of software 
 For the Windows system, QGIS and GRASS can be installed at the same by installing the QGIS with GRASS addon. The installer can be downloaded from [here](https://qgis.org/en/site/forusers/download.html). Normally we will have both QGIS and GRASS installed in the system, and both of them are linked with python3 under the QGIS installation folder. The installation of GRASS addon for Windows system can be found [here](https://grasswiki.osgeo.org/wiki/AddOns)
 
-### Setup python environment for QGIS and GRASS GIS in Windows 
+#### Setup python environment for QGIS and GRASS GIS in Windows 
 
 The python environment for QGIS and GRASS GIS in Windows can be set up by modifying the following command or copy them into a .bat file 
 ```
@@ -99,7 +129,7 @@ set QT_PLUGIN_PATH=%OSGEO4W_ROOT%\apps\qgis\qtplugins;%OSGEO4W_ROOT%\apps\qt5\pl
 set QGIS_PREFIX_PATH=%OSGEO4W_ROOT:\=/%/apps/qgis
 ```
 
-### Validate the installation
+#### Validate the installation
 
 First, open a command-line window and type, and copy the modified above command or run a .bat file that contains the above-modified commands. 
 Check if the current default python is the python from the QGIS folder.
@@ -129,8 +159,8 @@ Check if we can load the required QGIS and GRASS packages
 
 ```
 
-## Install QGIS and GRASS in Ubuntu systems
-### Installation of software 
+### Install QGIS and GRASS in Ubuntu systems
+#### Installation of software 
 Similar to Windows, Both QGIS and GRASS can be installed at the same time by installing the QGIS with GRASS addon. The installation procedure is the following: 
 
 - Check system default python 3 path and it's version, better be python3.8. 
@@ -159,7 +189,7 @@ sudo apt install qgis qgis-plugin-grass
 
 ```
 
-### Setup python environment for QGIS and GRASS GIS in Windows 
+#### Setup python environment for QGIS and GRASS GIS in Windows 
 
 In an ubuntu system, the QGIS will be installed with system default python3. we can directly import QGIS using system default python3. 
 
@@ -199,7 +229,7 @@ export PYTHONPATH=$PYTHONPATH:'/usr/lib/grass78/etc/python'  ### folder has a gr
 export PYTHONPATH=$PYTHONPATH:'/usr/share/qgis/python/plugins' ## folder has db_manager and processing
 export PYTHONPATH=$PYTHONPATH:'/usr/share/qgis/python' ## folder has plugin and console 
 ```
-### Validate the installation
+#### Validate the installation
 First, open a command line and then copy the modified above command line and then run the following commands. 
 ```
 >python
@@ -219,9 +249,9 @@ First, open a command line and then copy the modified above command line and the
 >>>from grass.pygrass.modules import Module
 ```
 
-## Install QGIS and GRASS in Graham systems
+### Install QGIS and GRASS in Graham systems
 
-### Installation of software 
+#### Installation of software 
 In the Graham system, the QGIS3.1x is preinstalled and can be load directly, but unfortunately, the preinstalled GRASS is complied with different compilers and thus can not be load with QGIS at the same time. So we have to load preinstalled QGIS and then manually compile GRASS. 
 
 - Load pre-installed QGIS and setup python environment 
@@ -274,7 +304,7 @@ cd $HOME/src/grass_addon/grass7/raster/r.accumulate
 make MODULE_TOPDIR=$MODULE_TOPDIR
 
 ```
-### Setup python environment for QGIS and GRASS GIS in Graham
+#### Setup python environment for QGIS and GRASS GIS in Graham
 
 ```
 export PYTHONPATH=/cvmfs/soft.computecanada.ca/easybuild/software/2020/avx2/Compiler/gcc9/qgis/3.10.6/share/qgis/python:$PYTHONPATH
@@ -292,7 +322,7 @@ export LD_LIBRARY_PATH=$HOME/GRASS/grass79/lib:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH=$HOME/GRASS/grass79/scripts:$LD_LIBRARY_PATH
 
 ```
-### Validate the installation
+#### Validate the installation
 First, open a command line and then copy the modified above command line and then run the following commands. 
 ```
 >python
@@ -311,10 +341,10 @@ First, open a command line and then copy the modified above command line and the
 >>>from grass.pygrass.modules.shortcuts import raster as r
 >>>from grass.pygrass.modules import Module
 ```
-# Install other dependent python packages
+## Install other dependent python packages
 For other dependent python packages, they can be installed via pip. Most of them included in python, only a few unavailable packages need to be installed. Before using pip, we need to set up the python environment for QGIS and GRASS as discussed in the previous section. Then using pip to install packages listed in Table 1. 
 
-# Install BasinMaker
+## Install BasinMaker
 Download or clone BasinMaker repository by:
 ```
 git clone https://github.com/dustming/RoutingTool.git GIS_Toolbox 
@@ -326,7 +356,7 @@ export PYTHONPATH=$Path_to_BasinMaker/Toolbox_Common_Functions:$PYTHONPATH
 export RoutingToolFolder=$Path_to_BasinMaker
 ```
 
-# Functions from QGIS and GRASS GIS
+## Functions from QGIS and GRASS GIS
 | Function name                         	| QGIS/GRASS 	|
 |---------------------------------------	|------------	|
 | g.region                              	| GRASS      	|
