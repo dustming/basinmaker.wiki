@@ -66,25 +66,18 @@ conda activate basinmaker
 
 ```
 
-## Install needed python packages and run exmaples 
+## Install needed python packages and run following exmaples: 
 ```
 pip install pandas pytest scipy simpledbf
 
-
-cd basinmaker/examples/extract_part_of_existing_lake_river_routing_structure/
-python example_select_part_of_routing_product.py
-
-cd basinmaker/examples/simplify_existing_routing_product_by_drainage_area/
-python example_simplify_routing_structure_by_increase_da.py
-
-cd basinmaker/examples/extract_part_of_existing_lake_river_routing_structure/
-python example_generate_hrus_and_model_inputs.py
-
-cd basinmaker/examples/simplify_existing_routing_structure_by_filter_lakes/
-python simplify_existing_routing_structure_by_filter_lakes.py
-
 ```
+* [extract part of existing lake river routing structure](https://github.com/dustming/basinmaker/tree/master/examples/extract_part_of_existing_lake_river_routing_structure)
 
+* [simplify existing routing product by drainage area](https://github.com/dustming/basinmaker/tree/master/examples/simplify_existing_routing_product_by_drainage_area)
+
+* [simplify the existing lake-river routing structure by filtering lakes](https://github.com/dustming/basinmaker/tree/master/examples/simplify_existing_routing_structure_by_filter_lakes)
+
+* [define HRUs based on the existing lake-river routing structure and generate Raven model inputs](https://github.com/dustming/basinmaker/tree/master/examples/generate_hru_and_model_inputs)
      
 # Install basinmaker to delineate lake-river routing structure      
 ## Overview
