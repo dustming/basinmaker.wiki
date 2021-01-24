@@ -7,11 +7,11 @@
 
     2.2. [Install QGIS and GRASS in different systems](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)
    
-           1.1 [Install QGIS and GRASS in Windows systems]()
+       1.1 [Install QGIS and GRASS in Windows systems]()
    
-           1.2 [Install QGIS and GRASS in Ubuntu systems]()
+       1.2 [Install QGIS and GRASS in Ubuntu systems]()
    
-           1.3 [Install QGIS and GRASS in Graham systems]()
+       1.3 [Install QGIS and GRASS in Graham systems]()
 
      2.3. [Install other dependent python packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-other-dependent-python-packages) 
 
@@ -35,6 +35,28 @@ conda activate basinmaker
 ## Install qgsi to this envriroment
 ```
 conda install -c conda-forge qgis
+
+``` 
+
+## Install basinmaker to this envriroment
+```
+
+git clone https://github.com/dustming/basinmaker.git basinmaker 
+conda develop ./basinmaker/basinmaker
+
+conda env config vars list
+
+conda env config vars set QGISPrefixPath='C:\\QGIS310\\apps\\qgis\\'
+
+conda deactivate 
+
+conda activate basinmaker 
+
+pip install pandas
+pip install pytest
+pip install scipy 
+pip install simpledbf 
+
 
 ``` 
 
