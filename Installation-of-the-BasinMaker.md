@@ -7,11 +7,11 @@
 
     2.2. [Install QGIS and GRASS in different systems](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-BasinMaker#Install-QGIS-and-GRASS-in-different-systems)
    
-       1.1 [Install QGIS and GRASS in Windows systems]()
+      2.2.1 [Install QGIS and GRASS in Windows systems](https://github.com/dustming/basinmaker/wiki/Installation-of-the-BasinMaker#install-qgis-and-grass-in-windows-system)
    
-       1.2 [Install QGIS and GRASS in Ubuntu systems]()
+      2.2.2 [Install QGIS and GRASS in Ubuntu systems](https://github.com/dustming/basinmaker/wiki/Installation-of-the-BasinMaker#install-qgis-and-grass-in-ubuntu-systems)
    
-       1.3 [Install QGIS and GRASS in Graham systems]()
+      2.2.3 [Install QGIS and GRASS in Graham systems](https://github.com/dustming/basinmaker/wiki/Installation-of-the-BasinMaker#install-qgis-and-grass-in-graham-systems)
 
      2.3. [Install other dependent python packages](https://github.com/dustming/RoutingTool/wiki/Installation-of-the-toolbox#Install-other-dependent-python-packages) 
 
@@ -21,45 +21,69 @@
 
 
 # Install basinmaker to processing existing routing structure
-## Install anaconda 
-The installer of anaconda can be installed from [here](https://www.anaconda.com/products/individual). Tools can be used without anaconda. If no anaconda is installed user has to manually setup QGIS python enviroment.
+If basinmaker is only used to processing existing routing structure like the version 2 lake river routing product, the basinmake can be worked with in the anaconda environment. It's is the clean and simplest way to use basinmker. 
 
-## Create a empty python envriroment 
-If you already have installed anaconda and a python envriroment for qgis has been installed. Go to [here]().
+## Install anaconda 
+The installer of anaconda can be installed from [here](https://www.anaconda.com/products/individual). Tools can be used without anaconda. If no anaconda is installed user has to manually setup QGIS python environment.
+
+## Create a empty python environment 
 Open conda command line, do following 
 ```
 conda create --name basinmaker
 conda activate basinmaker
 
 ``` 
-## Install qgsi to this envriroment
+
+## Install qgsi to this environment
 ```
 conda install -c conda-forge qgis
 
 ``` 
 
-## Install basinmaker to this envriroment
+## Install basinmaker to this environment
 ```
-
 git clone https://github.com/dustming/basinmaker.git basinmaker 
 conda develop ./basinmaker/basinmaker
 
-conda env config vars list
+```
+ 
+## Set up QGIS environment variable 
+```
+# find path of QGIS_PREFIX_PATH
+python
+>>> impot os
+>>> os.environ
 
-conda env config vars set QGISPrefixPath='C:\\QGIS310\\apps\\qgis\\'
-
+>>> quit()
+# check if QGIS_PREFIX_PATH is already exist in the environment 
+# if yes move to next step 
+# if not 
+# find a environment vaibale name similar to QGIS_PREFIX_PATH. and use it to define 
+# a new environment variable. normally it should be a path to the environment library 
+conda env config vars set QGIS_PREFIX_PATH='C:\\Users/dustm/anaconda3/envs/basinmaker/Library'
 conda deactivate 
-
 conda activate basinmaker 
 
-pip install pandas
-pip install pytest
-pip install scipy 
-pip install simpledbf 
+```
+
+## Install needed python packages and run exmaples 
+```
+pip install pandas pytest scipy simpledbf
 
 
-``` 
+cd basinmaker/examples/extract_part_of_existing_lake_river_routing_structure/
+python example_select_part_of_routing_product.py
 
+cd basinmaker/examples/simplify_existing_routing_product_by_drainage_area/
+python example_simplify_routing_structure_by_increase_da.py
+
+cd basinmaker/examples/extract_part_of_existing_lake_river_routing_structure/
+python example_generate_hrus_and_model_inputs.py
+
+cd basinmaker/examples/simplify_existing_routing_structure_by_filter_lakes/
+python simplify_existing_routing_structure_by_filter_lakes.py
+
+```
 
      
 # Install basinmaker to delineate lake-river routing structure      
