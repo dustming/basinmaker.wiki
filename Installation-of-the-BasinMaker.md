@@ -36,7 +36,7 @@ conda activate basinmaker
 
 ``` 
 
-## Install qgsi to this environment
+## Install qgis to this environment
 ```
 conda install -c conda-forge qgis
 
