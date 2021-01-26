@@ -53,15 +53,17 @@ conda develop ./basinmaker/basinmaker
 ```
 # find path of QGIS_PREFIX_PATH
 python
->>> impot os
+>>> import os
 >>> os.environ
+# alternatively, to look for QGIS_PREFIX_PATH specifically:
+>>> print(os.environ.get('QGIS_PREFIX_PATH'))
 
 >>> quit()
 # check if QGIS_PREFIX_PATH is already exist in the environment 
 # if yes move to next step 
 # if not 
-# find a environment vaibale name similar to QGIS_PREFIX_PATH. and use it to define 
-# a new environment variable. normally it should be a path to the environment library 
+# find a environment variable name similar to QGIS_PREFIX_PATH, and use it to define 
+# a new environment variable. Normally it should be a path to the environment library 
 conda env config vars set QGIS_PREFIX_PATH='C:\\Users/dustm/anaconda3/envs/basinmaker/Library'
 conda deactivate 
 conda activate basinmaker 
