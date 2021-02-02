@@ -112,7 +112,7 @@ Download basinmaker to a folder where you can easily find later. Let's say Basin
 
 ```
 git clone https://github.com/dustming/basinmaker.git basinmaker 
-conda develop ./basinmaker/basinmaker
+python setup.py develop
 
 ```
 
