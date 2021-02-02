@@ -1,5 +1,8 @@
 # Table of content 
 1. [Install basinmaker to processing existing routing structure](https://github.com/dustming/basinmaker/wiki/Installation-of-the-BasinMaker#install-basinmaker-to-processing-existing-routing-structure) 
+
+    1.1 [Installation procedure for QGIS working under anaconda environments]()
+    1.2 [Installation procedure for ArcGIS working under ArcGIS Pro environments]()
         
 2. [Install basinmaker to delineate lake-river routing structure](https://github.com/dustming/basinmaker/wiki/Installation-of-the-BasinMaker#install-basinmaker-to-delineate-lake-river-routing-structure) 
 
@@ -22,13 +25,13 @@
 
 # Install basinmaker to processing existing routing structure
 
-
+## Installation procedure for qgis working under anaconda environments 
 If basinmaker is only used to processing existing routing structure like the version 2 lake river routing product, the basinmake can be worked with in the anaconda environment. It's is the clean and simplest way to use basinmker. 
 
-## Install anaconda 
+### Install anaconda 
 The installer of anaconda can be installed from [here](https://www.anaconda.com/products/individual). Tools can be used without anaconda. If no anaconda is installed user has to manually setup QGIS python environment.
 
-## Create a empty python environment 
+### Create a empty python environment 
 Open conda command line, do following 
 ```
 conda create --name basinmaker
@@ -36,20 +39,20 @@ conda activate basinmaker
 
 ``` 
 
-## Install qgis to this environment
+### Install qgis to this environment
 ```
 conda install -c conda-forge qgis
 
 ``` 
 
-## Install basinmaker to this environment
+### Install basinmaker to this environment
 ```
 git clone https://github.com/dustming/basinmaker.git basinmaker 
 conda develop ./basinmaker/basinmaker
 
 ```
  
-## Set up QGIS environment variable 
+### Set up QGIS environment variable 
 ```
 # find path of QGIS_PREFIX_PATH
 python
@@ -70,7 +73,8 @@ conda activate basinmaker
 
 ```
 
-## Install needed python packages and run following exmaples: 
+### Install needed python packages and run following examples: 
+
 ```
 pip install pandas pytest scipy simpledbf netCDF4
 
@@ -82,6 +86,42 @@ pip install pandas pytest scipy simpledbf netCDF4
 * [simplify the existing lake-river routing structure by filtering lakes](https://github.com/dustming/basinmaker/tree/master/examples/simplify_existing_routing_structure_by_filter_lakes)
 
 * [define HRUs based on the existing lake-river routing structure and generate Raven model inputs](https://github.com/dustming/basinmaker/tree/master/examples/generate_hru_and_model_inputs)
+
+
+
+## Installation procedure for ArcGIS working under ArcGIS Pro environments
+ 
+### Create a new ArcGIS pro python work environment 
+First, a new ArcGIS pro python work environment needs to be created following the instructions in [here](https://developers.arcgis.com/python/guide/install-and-set-up/)
+
+### Install python packages 
+Then active python command Prompt, which can be found by search "python command Prompt". In the active python command prompt, active the new ArcGIS pro work environment you had just created and run following commands:
+```
+pip install simpledbf
+```
+### Install basinmaker to this environment
+Download basinmaker to a folder where you can easily find later. Let's say BasinMaker_Foder 
+
+```
+git clone https://github.com/dustming/basinmaker.git basinmaker 
+conda develop ./basinmaker/basinmaker
+
+```
+
+Here are some arcgis pro python examples 
+
+* [extract part of existing lake river routing structure](https://github.com/dustming/basinmaker/tree/master/examples/arcgis_examples/extract_part_of_existing_lake_river_routing_structure)
+
+* [simplify existing routing product by drainage area](https://github.com/dustming/basinmaker/tree/master/examples/arcgis_examples/simplify_existing_routing_product_by_drainage_area)
+
+* [simplify the existing lake-river routing structure by filtering lakes](https://github.com/dustming/basinmaker/tree/master/examples/arcgis_examples/simplify_existing_routing_structure_by_filter_lakes)
+
+* [define HRUs based on the existing lake-river routing structure and generate Raven model inputs](https://github.com/dustming/basinmaker/tree/master/examples/arcgis_examples/generate_hru_and_model_inputs)
+
+
+The basinmaker can also running within GUI of ArcGIS pro. which requires load basinmaker.tbx via Arc Catalog.
+
+
 
 
 
