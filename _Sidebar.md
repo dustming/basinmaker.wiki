@@ -8,8 +8,4 @@ Funded under Lake Futures project of Global Water Futures program.
 Table of contents:
 - [[Home]]
 - [[Installation of the BasinMaker]]
-- [[Application procedure for watershed delineation with lakes]]
-- [[Application procedure for post-processing tools]]
-- [[List of tools provided by BasinMaker ]]
-- [[The application procedure to working with the large domain with high-resolution DEM]]
 
