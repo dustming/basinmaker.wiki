@@ -3,5 +3,5 @@
    <img src="https://github.com/dustming/basinmaker/wiki/figures/logos/GWF_logo.png" width="9%" height="9%" />
    <img src="https://github.com/dustming/basinmaker/wiki/figures/logos/LAKEFUTURES_logo.png" width="9%" height="9%" />
 <br>
-   &copy; 2019-2020 - The Routing Toolbox - ming.han@uwaterloo.ca
+   &copy; 2019-2021 - BasinMaker- ming.han@uwaterloo.ca
 </p>
