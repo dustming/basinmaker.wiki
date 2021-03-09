@@ -21,21 +21,21 @@ The following attributes can be found in `finalcat_info`:
 | RivLength  | ???     | Float   | Length of river |
 | BasSlope   | ???     | Float   | Slope of basin |
 | BasAspect  | ???     | Float   | Aspect of basin |
-| BasArea    | [m2]    | Float   | Area of basin |
+| BasArea    | [m<sup>2</sup>]    | Float   | Area of basin |
 | BkfWidth   | ???     | Float   | Bankfull width (width of river when full) |
 | BkfDepth   | ???     | Float   | Bankfull depth (depth of river when full) |
 | Lake_Cat   | [-]     | Integer | Lake category<br>0: basin without lake<br>1: basin with lake and lake connected by river network<br>2: basin with lake and lake not connected by the river network |
 | HyLakeId   | [-]     | Integer | Basin ID in HydroLAKES database |
-| LakeVol    | [km3]   | Float   | Volume of lake; 0.0 for basins w/o lake |
+| LakeVol    | [km<sup>3</sup>]   | Float   | Volume of lake; 0.0 for basins w/o lake |
 | LakeDepth  | [m]     | Float   | Depth of lake; 0.0 for basins w/o lake |
-| LakeArea   | [m2]    | Float   | Area of lake; 0.0 for basins w/o lake |
+| LakeArea   | [m<sup>2</sup>]    | Float   | Area of lake; 0.0 for basins w/o lake |
 | Laketype   | [-]     | Integer | Type of lake (assigned by HydroLAKES)<br>0: basin without lake<br>1: basin with lake and lake is natural<br>2: basin with lake and lake is reservoir<br>3: basin with lake and lake is natural with regulations |
 | Has_Gauge  | [-]     | Integer | Basin has streamflow gauge station at outlet<br>0: basin has no observation streamflow gauge station<br>1: basin has streamflow gauge station |
 | MeanElev   | ???     | Float   | Basin mean elevation |
 | FloodP_n   | ???     | Float   | XXXX |
-| Q_Mean     | [m3/s]  | Float   | Basin mean streamflow; estimated based on XXXX |
+| Q_Mean     | [m<sup>3</sup>/s]  | Float   | Basin mean streamflow; estimated based on XXXX |
 | Ch_n       | ???     | Float   | XXXX |
-| DrainArea  | [m2]    | Float   | Basin drainage area based on routing product |
+| DrainArea  | [m<sup>2</sup>]    | Float   | Basin drainage area based on routing product |
 | Strahler   | [-]     | Integer | XXXX |
 | Seg_ID     | [-]     | Integer | XXXX |
 | Seg_order  | [-]     | Integer | XXXX |
