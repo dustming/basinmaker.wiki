@@ -2,7 +2,7 @@
 
 The routing product distributed under XXXX is providing several shape files:
 1.  `catchment_without_merging_lakes.*` containing XXXX
-2.  `drainage_region_outline_XXXX_YYYYY.*` containing drainage region outline of subregion YYYYY within region XXXX (more details [here](https://github.com/dustming/basinmaker/wiki/Routing-Product-v2#catchment-information-shapefile-finalcat_info))
+2.  `drainage_region_outline_XXXX_YYYYY.*` containing drainage region outline of subregion YYYYY within region XXXX (more details [here](https://github.com/dustming/basinmaker/wiki/Routing-Product-v2#drainage-region-outline-drainage_region_outline_xxxx_yyyyy))
 3.  `finalcat_info_riv.*` containing XXXX
 4.  `finalcat_info.*` containing XXXX (more details [here](https://github.com/dustming/basinmaker/wiki/Routing-Product-v2#catchment-information-shapefile-finalcat_info))
 5.  `obs_gauges.*` containing XXXX
@@ -12,9 +12,85 @@ The routing product distributed under XXXX is providing several shape files:
 
 ### XXXXX `catchment_without_merging_lakes` 
 
+| Name | Unit | Type | Description and Specific Values |
+| :--- | :--- | :--- | :------------------------------ |
+| SubId      | | Integer | |
+| DowSubId   | | Integer | |
+| RivSlope   | | Float   | |
+| RivLength  | | Float   | |
+| BasSlope   | | Float   | |
+| BasAspect  | | Float   | |
+| BasArea    | | Float   | |
+| BkfWidth   | | Float   | |
+| BkfDepth   | | Float   | |
+| Lake_Cat   | | Integer | |
+| HyLakeId   | | Integer | |
+| LakeVol    | | Float   | |
+| LakeDepth  | | Float   | |
+| LakeArea   | | Float   | |
+| Laketype   | | Integer | |
+| Has_Gauge  | | Integer | |
+| MeanElev   | | Float   | |
+| FloodP_n   | | Float   | |
+| Q_Mean     | | Float   | |
+| Ch_n       | | Float   | |
+| DrainArea  | | Float   | |
+| Strahler   | | Integer | |
+| Seg_ID     | | Integer | |
+| Seg_order  | | Integer | |
+| Max_DEM    | | Float   | |
+| Min_DEM    | | Float   | |
+| DA_Obs     | | Float   | |
+| DA_error   | | Float   | |
+| Obs_NM     | | String  | |
+| SRC_obs    | | String  | |
+| centroid_x | | Float   | |
+| centroid_y | | Float   | | 
+
 ### Drainage region outline `drainage_region_outline_XXXX_YYYYY`
 
+| Name | Unit | Type | Description and Specific Values |
+| :--- | :--- | :--- | :------------------------------ |
+| Id        | | Integer | |
+| region    | | Integer | |
+| sub_reg   | | Integer | |
+
 ### XXXXX `finalcat_info_riv`
+
+| Name | Unit | Type | Description and Specific Values |
+| :--- | :--- | :--- | :------------------------------ |
+| SubId         | | Integer | | 
+| DowSubId	| | Integer | | 
+| RivSlope	| | Float   | | 
+| RivLength	| | Float   | | 
+| BasSlope	| | Float   | | 
+| BasAspect	| | Float   | | 
+| BasArea	| | Float   | | 
+| BkfWidth	| | Float   | | 
+| BkfDepth	| | Float   | | 
+| Lake_Cat	| | Integer | | 
+| HyLakeId	| | Integer | | 
+| LakeVol	| | Float   | | 
+| LakeDepth	| | Float   | | 
+| LakeArea	| | Float   | | 
+| Laketype	| | Integer | | 
+| Has_Gauge	| | Integer | | 
+| MeanElev	| | Float   | | 
+| FloodP_n	| | Float   | | 
+| Q_Mean	| | Float   | | 
+| Ch_n		| | Float   | | 
+| DrainArea	| | Float   | | 
+| Strahler	| | Integer | | 
+| Seg_ID	| | Integer | | 
+| Seg_order	| | Integer | | 
+| Max_DEM	| | Float   | | 
+| Min_DEM	| | Float   | | 
+| DA_Obs	| | Float   | | 
+| DA_error	| | Float   | | 
+| Obs_NM	| | String  | | 
+| SRC_obs	| | String  | | 
+| centroid_x	| | Float   | | 
+| centroid_y	| | Float   | | 
 
 ### Catchment Information Shapefile `finalcat_info` 
 The following attributes can be found in `finalcat_info`:
