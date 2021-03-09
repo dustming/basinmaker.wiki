@@ -2,13 +2,19 @@
 
 The routing product distributed under XXXX is providing several shape files:
 1.  `catchment_without_merging_lakes.*` containing XXXX
-2.  `drainage_region_outline_0003_00005.*` containing XXXX 
+2.  `drainage_region_outline_XXXX_YYYYY.*` containing drainage region outline of subregion YYYYY within region XXXX (more details [here](https://github.com/dustming/basinmaker/wiki/Routing-Product-v2#catchment-information-shapefile-finalcat_info))
 3.  `finalcat_info_riv.*` containing XXXX
 4.  `finalcat_info.*` containing XXXX (more details [here](https://github.com/dustming/basinmaker/wiki/Routing-Product-v2#catchment-information-shapefile-finalcat_info))
 5.  `obs_gauges.*` containing XXXX
 6.  `river_without_merging_lakes.*` containing XXXX
 7.  `sl_connected_lake.*` containing XXXX
 8.  `sl_non_connected_lake.*` containing XXXX
+
+### XXXXX `catchment_without_merging_lakes` 
+
+### Drainage region outline `drainage_region_outline_XXXX_YYYYY`
+
+### XXXXX `finalcat_info_riv`
 
 ### Catchment Information Shapefile `finalcat_info` 
 The following attributes can be found in `finalcat_info`:
@@ -47,6 +53,14 @@ The following attributes can be found in `finalcat_info`:
 | SRC_obs    | [-]     | String  | Country operating streamflow gauging station (CA=WSC and US=USGS; `Null` for basins w/o streamflow gauging station) |
 | centroid_x | [deg_W] | Float   | Basin centroid longitude |
 | centroid_y | [deg_N] | Float   | Basin centroid latitude |
+
+### XXXXX `obs_gauges`
+
+### XXXXX `river_without_merging_lakes`
+
+### XXXXX `sl_connected_lake`
+
+### XXXXX `sl_non_connected_lake`
 
 ### Known issues with the Routing Product:
 * XXXX
