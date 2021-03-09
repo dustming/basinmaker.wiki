@@ -34,7 +34,7 @@ The following attributes can be found in `finalcat_info `:
 | FloodP_n   | ???     | Float   | XXXX |
 | Q_Mean     | [m3/s]  | Float   | Basin mean streamflow; estimated based on XXXX |
 | Ch_n       | ???     | Float   | XXXX |
-| DrainArea  | [m2]    | Float   | basin drainage area based on routing product |
+| DrainArea  | [m2]    | Float   | Basin drainage area based on routing product |
 | Strahler   | [-]     | Integer | XXXX |
 | Seg_ID     | [-]     | Integer | XXXX |
 | Seg_order  | [-]     | Integer | XXXX |
