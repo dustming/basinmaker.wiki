@@ -12,40 +12,7 @@ The routing product distributed under XXXX is providing several shape files:
 
 ### XXXXX `catchment_without_merging_lakes` 
 
-| Name | Unit | Type | Description and Specific Values |
-| :--- | :--- | :--- | :------------------------------ |
-| SubId      | | Integer | |
-| DowSubId   | | Integer | |
-| RivSlope   | | Float   | |
-| RivLength  | | Float   | |
-| BasSlope   | | Float   | |
-| BasAspect  | | Float   | |
-| BasArea    | | Float   | |
-| BkfWidth   | | Float   | |
-| BkfDepth   | | Float   | |
-| Lake_Cat   | | Integer | |
-| HyLakeId   | | Integer | |
-| LakeVol    | | Float   | |
-| LakeDepth  | | Float   | |
-| LakeArea   | | Float   | |
-| Laketype   | | Integer | |
-| Has_Gauge  | | Integer | |
-| MeanElev   | | Float   | |
-| FloodP_n   | | Float   | |
-| Q_Mean     | | Float   | |
-| Ch_n       | | Float   | |
-| DrainArea  | | Float   | |
-| Strahler   | | Integer | |
-| Seg_ID     | | Integer | |
-| Seg_order  | | Integer | |
-| Max_DEM    | | Float   | |
-| Min_DEM    | | Float   | |
-| DA_Obs     | | Float   | |
-| DA_error   | | Float   | |
-| Obs_NM     | | String  | |
-| SRC_obs    | | String  | |
-| centroid_x | | Float   | |
-| centroid_y | | Float   | | 
+The attributes are the same as in `final cat_info.*`. Please see [here](https://github.com/dustming/basinmaker/wiki/Routing-Product-v2#catchment-information-shapefile-finalcat_info).
 
 ### Drainage region outline `drainage_region_outline_XXXX_YYYYY`
 
@@ -57,40 +24,7 @@ The routing product distributed under XXXX is providing several shape files:
 
 ### XXXXX `finalcat_info_riv`
 
-| Name | Unit | Type | Description and Specific Values |
-| :--- | :--- | :--- | :------------------------------ |
-| SubId         | | Integer | | 
-| DowSubId	| | Integer | | 
-| RivSlope	| | Float   | | 
-| RivLength	| | Float   | | 
-| BasSlope	| | Float   | | 
-| BasAspect	| | Float   | | 
-| BasArea	| | Float   | | 
-| BkfWidth	| | Float   | | 
-| BkfDepth	| | Float   | | 
-| Lake_Cat	| | Integer | | 
-| HyLakeId	| | Integer | | 
-| LakeVol	| | Float   | | 
-| LakeDepth	| | Float   | | 
-| LakeArea	| | Float   | | 
-| Laketype	| | Integer | | 
-| Has_Gauge	| | Integer | | 
-| MeanElev	| | Float   | | 
-| FloodP_n	| | Float   | | 
-| Q_Mean	| | Float   | | 
-| Ch_n		| | Float   | | 
-| DrainArea	| | Float   | | 
-| Strahler	| | Integer | | 
-| Seg_ID	| | Integer | | 
-| Seg_order	| | Integer | | 
-| Max_DEM	| | Float   | | 
-| Min_DEM	| | Float   | | 
-| DA_Obs	| | Float   | | 
-| DA_error	| | Float   | | 
-| Obs_NM	| | String  | | 
-| SRC_obs	| | String  | | 
-| centroid_x	| | Float   | | 
-| centroid_y	| | Float   | | 
+The attributes are the same as in `final cat_info.*`. Please see [here](https://github.com/dustming/basinmaker/wiki/Routing-Product-v2#catchment-information-shapefile-finalcat_info).
 
 ### Catchment Information Shapefile `finalcat_info` 
 The following attributes can be found in `finalcat_info`:
@@ -146,7 +80,37 @@ The following attributes can be found in `finalcat_info`:
 
 ### XXXXX `river_without_merging_lakes`
 
+The attributes are the same as in `final cat_info.*`. Please see [here](https://github.com/dustming/basinmaker/wiki/Routing-Product-v2#catchment-information-shapefile-finalcat_info).
+
 ### XXXXX `sl_connected_lake`
+
+This information is coming directly from the HydroLAKES database. The attribute names in the shapefile are the ones used in HydroLAKES. In total, five attributes will be used for the Routing Product. The attribute names used therein are indicated in the following table. The other attributes and their values are only kept for completeness and user's convenience.
+
+| Name<br>HydroLAKES | Name<br>Routing Product | Unit | Type | Description and Specific Values |
+| :--- | :--- | :--- | :--- | :------------------------------ |
+| Hylak_id     | HyLakeId  | | Integer | | 
+| Lake_name    | n/a 	   | | String  | | 
+| Country      | n/a 	   | | String  | | 
+| Continent    | n/a 	   | | String  | | 
+| Poly_src     | n/a 	   | | String  | | 
+| Lake_type    | Laketype  | | Integer | | 
+| Grand_id     | n/a       | | Integer | | 
+| Lake_area    | LakeArea  | | Float   | | 
+| Shore_len    | n/a       | | Float   | | 
+| Shore_dev    | n/a       | | Float   | | 
+| Vol_total    | LakeVol   | | Float   | | 
+| Vol_res      | n/a       | | Float   | | 
+| Vol_src      | n/a       | | Integer | | 
+| Depth_avg    | LakeDepth | | Float   | | 
+| Dis_avg      | n/a	   | | Float   | | 
+| Res_time     | n/a	   | | Float   | | 
+| Elevation    | n/a	   | | Integer | | 
+| Slope_100    | n/a	   | | Float   | | 
+| Wshd_area    | n/a	   | | Float   | | 
+| Pour_long    | n/a	   | | Float   | | 
+| Pour_lat     | n/a	   | | Float   | | 
+| layer	       | n/a	   | | String  | remove | 
+| path	       | n/a	   | | String  | remove | 
 
 ### XXXXX `sl_non_connected_lake`
 
