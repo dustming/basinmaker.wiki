@@ -1,0 +1,48 @@
+Routing Product
+
+The routing product distributed under XXXX is providing several shape files:
+1.  `catchment_without_merging_lakes.*` containing XXXX
+2.  `drainage_region_outline_0003_00005.*` containing XXXX 
+3.  `finalcat_info_riv.*` containing XXXX
+4.  `finalcat_info.*` containing XXXX
+5.  `obs_gauges.*` containing XXXX
+6.  `river_without_merging_lakes.*` containing XXXX
+7.  `sl_connected_lake.*` containing XXXX
+8.  `sl_non_connected_lake.*` containing XXXX
+
+The following attributes can be found in `finalcat_info `:
+
+| Name | Unit | Type | Description and Specific Values |
+| :--- | :--- | :--- | :------------------------------ |
+| SubId      | [-]     | Integer | (Sub)Basins ID |
+| DowSubId   | [-]     | Integer | ID of basin upstream of current basin |
+| RivSlope   | ???     | Float   | Slope of river |
+| RivLength  | ???     | Float   | Length of river |
+| BasSlope   | ???     | Float   | Slope of basin |
+| BasAspect  | ???     | Float   | Aspect of basin |
+| BasArea    | [m2]    | Float   | Area of basin |
+| BkfWidth   | ???     | Float   | Bankfull width (width of river when full) |
+| BkfDepth   | ???     | Float   | Bankfull depth (depth of river when full) |
+| Lake_Cat   | [-]     | Integer | Lake category<br>0: basin without lake<br>1: basin with lake and lake connected by river network<br>2: basin with lake and lake not connected by the river network |
+| HyLakeId   | [-]     | Integer | Basin ID in HydroLAKES database |
+| LakeVol    | [km3]   | Float   | Volume of lake; 0.0 for basins w/o lake |
+| LakeDepth  | [m]     | Float   | Depth of lake; 0.0 for basins w/o lake |
+| LakeArea   | [m2]    | Float   | Area of lake; 0.0 for basins w/o lake |
+| Laketype   | [-]     | Integer | Type of lake (assigned by HydroLAKES)<br>0: basin without lake<br>1: basin with lake and lake is natural<br>2: basin with lake and lake is reservoir<br>3: basin with lake and lake is natural with regulations |
+| Has_Gauge  | [-]     | Integer | Basin has streamflow gauge station at outlet<br>0: basin has no observation streamflow gauge station<br>1: basin has streamflow gauge station |
+| MeanElev   | ???     | Float   | Basin mean elevation |
+| FloodP_n   | ???     | Float   | XXXX |
+| Q_Mean     | [m3/s]  | Float   | Basin mean streamflow; estimated based on XXXX |
+| Ch_n       | ???     | Float   | XXXX |
+| DrainArea  | [m2]    | Float   | basin drainage area based on routing product |
+| Strahler   | [-]     | Integer | XXXX |
+| Seg_ID     | [-]     | Integer | XXXX |
+| Seg_order  | [-]     | Integer | XXXX |
+| Max_DEM    | ???     | Float   | XXXX |
+| Min_DEM    | ???     | Float   | XXXX |
+| DA_Obs     | [-]     | Float   | Basin drainage area reported by institution providing streamflow gauge observations; 0.0 for basins w/o streamflow gauge station |
+| DA_error   | [%]     | Float   | Error between basin drainage area reported by institution providing streamflow gauge observations (`DA_Obs`) and drainage area based on routing product (`DrainArea`) |
+| Obs_NM     | [-]     | String  | Name of streamflow observation gauging station (`Null` for basins w/o streamflow gauging station) |
+| SRC_obs    | [-]     | String  | Country operating streamflow gauging station (CA=WSC and US=USGS; `Null` for basins w/o streamflow gauging station) |
+| centroid_x | [deg_W] | Float   | Basin centroid longitude |
+| centroid_y | [deg_N] | Float   | Basin centroid latitude |
