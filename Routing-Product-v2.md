@@ -132,6 +132,18 @@ The following attributes can be found in `finalcat_info`:
 
 ### XXXXX `obs_gauges`
 
+| Name | Unit | Type | Description and Specific Values |
+| :--- | :--- | :--- | :------------------------------ |
+| cat          | | Integer | | 
+| label        | | String  | | 
+| STATION_NU   | | String  | why is that not `Obs_NM`? | 
+| Obs_ID       | | Integer | | 
+| DA_obs       | | Float   | | 
+| SRC_obs      | | String  | | 
+| Obs_IDn      | | Integer | what's the differemce to `Obs_ID`??? |   
+| layer        | | String  | needed? |
+| path         | | String  | needed? |
+
 ### XXXXX `river_without_merging_lakes`
 
 ### XXXXX `sl_connected_lake`
