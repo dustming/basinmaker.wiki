@@ -1,4 +1,4 @@
-Routing Product
+### The Routing Products 
 
 The routing product distributed under XXXX is providing several shape files:
 1.  `catchment_without_merging_lakes.*` containing XXXX
@@ -10,7 +10,8 @@ The routing product distributed under XXXX is providing several shape files:
 7.  `sl_connected_lake.*` containing XXXX
 8.  `sl_non_connected_lake.*` containing XXXX
 
-The following attributes can be found in `finalcat_info `:
+### Catchment Information Shapefile `finalcat_info` 
+The following attributes can be found in `finalcat_info`:
 
 | Name | Unit | Type | Description and Specific Values |
 | :--- | :--- | :--- | :------------------------------ |
@@ -46,3 +47,9 @@ The following attributes can be found in `finalcat_info `:
 | SRC_obs    | [-]     | String  | Country operating streamflow gauging station (CA=WSC and US=USGS; `Null` for basins w/o streamflow gauging station) |
 | centroid_x | [deg_W] | Float   | Basin centroid longitude |
 | centroid_y | [deg_N] | Float   | Basin centroid latitude |
+
+### Known issues with the Routing Product:
+* XXXX
+* XXXX
+
+Users are encouraged to report inconsistencies with the product. Please either report either to Ming Han (ming.han@uwaterloo.ca) or create an Issue.
