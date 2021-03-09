@@ -114,7 +114,7 @@ This information is coming directly from the HydroLAKES database. The attribute 
 
 ### XXXXX `sl_non_connected_lake`
 
-This information is coming directly from the HydroLAKES database. The attribute names in the shapefile are the ones used in HydroLAKES. In total, five attributes will be used for the Routing Product. The attributes are the same as in `sl_connected_lake.*`. Please see [here]() for the list of attributes. The attribute names used therein are indicated in the table. The other attributes and their values are only kept for completeness and user's convenience.
+This information is coming directly from the HydroLAKES database. The attribute names in the shapefile are the ones used in HydroLAKES. In total, five attributes will be used for the Routing Product. The attributes are the same as in `sl_connected_lake.*`. Please see [here](https://github.com/dustming/basinmaker/wiki/Routing-Product-v2#xxxxx-sl_connected_lake) for the list of attributes. The attribute names used therein are indicated in the table. The other attributes and their values are only kept for completeness and user's convenience.
 
 ### Known issues with the Routing Product:
 * XXXX
