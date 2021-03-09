@@ -8,4 +8,5 @@ Funded under Lake Futures project of Global Water Futures program.
 Table of contents:
 - [[Home]]
 - [[Installation of the BasinMaker]]
+- [[Routing Product v2]]
 
