@@ -4,7 +4,7 @@ The routing product distributed under XXXX is providing several shape files:
 1.  `catchment_without_merging_lakes.*` containing XXXX
 2.  `drainage_region_outline_0003_00005.*` containing XXXX 
 3.  `finalcat_info_riv.*` containing XXXX
-4.  `finalcat_info.*` containing XXXX
+4.  `finalcat_info.*` containing XXXX (more details [here](https://github.com/dustming/basinmaker/wiki/Routing-Product-v2#catchment-information-shapefile-finalcat_info))
 5.  `obs_gauges.*` containing XXXX
 6.  `river_without_merging_lakes.*` containing XXXX
 7.  `sl_connected_lake.*` containing XXXX
