@@ -110,8 +110,6 @@ This information is coming directly from the HydroLAKES database. The attribute 
 | Wshd_area    | n/a	   | | Float   | | 
 | Pour_long    | n/a	   | | Float   | | 
 | Pour_lat     | n/a	   | | Float   | | 
-| layer	       | n/a	   | | String  | remove | 
-| path	       | n/a	   | | String  | remove | 
 
 ### XXXXX `sl_non_connected_lake`
 
