@@ -70,14 +70,13 @@ The following attributes can be found in `finalcat_info`:
 
 | Name | Unit | Type | Description and Specific Values |
 | :--- | :--- | :--- | :------------------------------ |
-| label        | | String  | | 
 | DA_obs       | | Float   | Basin drainage area reported by institution providing streamflow gauge observations | 
 | SRC_obs      | | String  | Country operating streamflow gauging station (CA=WSC and US=USGS; `Null` for basins w/o streamflow gauging station | 
 | SubId      | | Integer | (Sub)Basins ID |   
 | DrainArea  | [m<sup>2</sup>]    | Float   | Basin drainage area based on routing product |
 | DA_error   | [%]     | Float   | Error between basin drainage area reported by institution providing streamflow gauge observations (`DA_Obs`) and drainage area based on routing product (`DrainArea`) |
 | Obs_NM   | | String  | Name of streamflow observation gauging station | 
-| Use_region   | | Integer  | 1: the drainage region product (drainage_region_XXXX) needs to be used due to the drainage area controlled by this gauge corvering more than 1 sub-region; 0: the sub-region product (drainage_region_XXXX_YYYYY) can be directly used for this gauge | 
+| Use_region   | | Integer  | Define which products needs to be used <br> 1: Use drainage_region_XXXX, because the drainage area controlled by this gauge covering more than one sub-region; <br> 0: Use drainage_region_XXXX_YYYYY can be directly used for this gauge | 
 | Region    | | String | Drainage Region code XXXX |
 | Sub_Reg   | | String | Sub-region code YYYYY |
 ### XXXXX `river_without_merging_lakes`
