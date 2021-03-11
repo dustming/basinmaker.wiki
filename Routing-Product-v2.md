@@ -57,28 +57,28 @@ The following attributes can be found in `finalcat_info`:
 | Strahler   | [-]     | Integer | XXXX |
 | Seg_ID     | [-]     | Integer | XXXX |
 | Seg_order  | [-]     | Integer | XXXX |
-| Max_DEM    | ???     | Float   | XXXX |
-| Min_DEM    | ???     | Float   | XXXX |
-| DA_Obs     | [-]     | Float   | Basin drainage area reported by institution providing streamflow gauge observations; 0.0 for basins w/o streamflow gauge station |
-| DA_error   | [%]     | Float   | Error between basin drainage area reported by institution providing streamflow gauge observations (`DA_Obs`) and drainage area based on routing product (`DrainArea`) |
+| Max_DEM    | m     | Float   | XXXX |
+| Min_DEM    | m     | Float   | XXXX |
+| DA_Obs     | [km<sup>2</sup>]     | Float   | Basin drainage area reported by institution providing streamflow gauge observations; 0.0 for basins w/o streamflow gauge station |
+| DA_error   | [%]     | Float   | Error defined by ratio between drainage area based on routing product (`DrainArea`) and basin drainage area reported by institution providing streamflow gauge observations (`DA_Obs`) |
 | Obs_NM     | [-]     | String  | Name of streamflow observation gauging station (`Null` for basins w/o streamflow gauging station) |
 | SRC_obs    | [-]     | String  | Country operating streamflow gauging station (CA=WSC and US=USGS; `Null` for basins w/o streamflow gauging station) |
 | centroid_x | [deg_W] | Float   | Basin centroid longitude |
 | centroid_y | [deg_N] | Float   | Basin centroid latitude |
 
-### XXXXX `obs_gauges`
+### XXXXX `obs_gauges.*`
 
 | Name | Unit | Type | Description and Specific Values |
 | :--- | :--- | :--- | :------------------------------ |
-| DA_obs       | | Float   | Basin drainage area reported by institution providing streamflow gauge observations | 
-| SRC_obs      | | String  | Country operating streamflow gauging station (CA=WSC and US=USGS; `Null` for basins w/o streamflow gauging station | 
-| SubId      | | Integer | (Sub)Basins ID |   
+| DA_obs       | [km<sup>2</sup>] | Float   | Basin drainage area reported by institution providing streamflow gauge observations | 
+| SRC_obs      | [-] | String  | Country operating streamflow gauging station (CA=WSC and US=USGS; `Null` for basins w/o streamflow gauging station | 
+| SubId      | [-] | Integer | (Sub)Basins ID |   
 | DrainArea  | [m<sup>2</sup>]    | Float   | Basin drainage area based on routing product |
-| DA_error   | [%]     | Float   | Error between basin drainage area reported by institution providing streamflow gauge observations (`DA_Obs`) and drainage area based on routing product (`DrainArea`) |
-| Obs_NM   | | String  | Name of streamflow observation gauging station | 
-| Use_region   | | Integer  | Define which products needs to be used <br> 1: Use drainage_region_XXXX, because the drainage area controlled by this gauge covering more than one sub-region; <br> 0: Use drainage_region_XXXX_YYYYY can be directly used for this gauge | 
-| Region    | | String | Drainage Region code XXXX |
-| Sub_Reg   | | String | Sub-region code YYYYY |
+| DA_error   | [%]     | Float   | Error defined by ratio between drainage area based on routing product (`DrainArea`) and basin drainage area reported by institution providing streamflow gauge observations (`DA_Obs`) |
+| Obs_NM   | [-] | String  | Name of streamflow observation gauging station | 
+| Use_region   | [-] | Integer  | Define which products needs to be used <br> 1: Use drainage_region_XXXX, because the drainage area controlled by this gauge covering more than one sub-region; <br> 0: Use drainage_region_XXXX_YYYYY can be directly used for this gauge | 
+| Region    | [-] | String | Drainage Region code XXXX |
+| Sub_Reg   | [-] | String | Sub-region code YYYYY |
 ### XXXXX `river_without_merging_lakes`
 
 The attributes are the same as in `final cat_info.*`. Please see [here](https://github.com/dustming/basinmaker/wiki/Routing-Product-v2#catchment-information-shapefile-finalcat_info).
