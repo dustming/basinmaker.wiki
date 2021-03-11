@@ -35,10 +35,10 @@ The following attributes can be found in `finalcat_info`:
 | :--- | :--- | :--- | :------------------------------ |
 | SubId      | [-]     | Integer | (Sub)Basins ID |
 | DowSubId   | [-]     | Integer | ID of basin upstream of current basin |
-| RivSlope   | %     | Float   | Slope of river |
+| RivSlope   | m/m     | Float   | Slope of river |
 | RivLength  | m     | Float   | Length of river |
-| BasSlope   | %     | Float   | Slope of basin |
-| BasAspect  | degree     | Float   | Aspect of basin |
+| BasSlope   | degree     | Float   | Slope of basin |
+| BasAspect  | degree     | Float   | Aspect of basin, it is counterclockwise from East: 90 degrees is North, 180 is West, 270 is South, 360 is East|
 | BasArea    | [m<sup>2</sup>]    | Float   | Area of basin |
 | BkfWidth   | m     | Float   | Bankfull width (width of river when full) |
 | BkfDepth   | m     | Float   | Bankfull depth (depth of river when full) |
@@ -50,9 +50,9 @@ The following attributes can be found in `finalcat_info`:
 | Laketype   | [-]     | Integer | Type of lake (assigned by HydroLAKES)<br>0: basin without lake<br>1: basin with lake and lake is natural<br>2: basin with lake and lake is reservoir<br>3: basin with lake and lake is natural with regulations |
 | Has_Gauge  | [-]     | Integer | Basin has streamflow gauge station at outlet<br>0: basin has no observation streamflow gauge station<br>1: basin has streamflow gauge station |
 | MeanElev   | m     | Float   | Basin mean elevation |
-| FloodP_n   | [-]     | Float   | Channel flood plain manning's coefficient |
+| FloodP_n   | [m<sup>1/3</sup>/s]     | Float   | Channel flood plain manning's coefficient |
 | Q_Mean     | [m<sup>3</sup>/s]  | Float   | Basin mean streamflow; estimated based on XXXX |
-| Ch_n       | [-]     | Float   | Main channel manning's coefficient |
+| Ch_n       |  [m<sup>1/3</sup>/s]     | Float   | Main channel manning's coefficient |
 | DrainArea  | [m<sup>2</sup>]    | Float   | Basin drainage area based on routing product |
 | Strahler   | [-]     | Integer | XXXX |
 | Seg_ID     | [-]     | Integer | XXXX |
