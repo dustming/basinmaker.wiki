@@ -54,11 +54,11 @@ The following attributes can be found in `finalcat_info`:
 | Q_Mean     | [m<sup>3</sup>/s]  | Float   | Basin mean streamflow; estimated based on XXXX |
 | Ch_n       |  [m<sup>1/3</sup>/s]     | Float   | Main channel manning's coefficient |
 | DrainArea  | [m<sup>2</sup>]    | Float   | Basin drainage area based on routing product |
-| Strahler   | [-]     | Integer | XXXX |
-| Seg_ID     | [-]     | Integer | XXXX |
-| Seg_order  | [-]     | Integer | XXXX |
-| Max_DEM    | m     | Float   | XXXX |
-| Min_DEM    | m     | Float   | XXXX |
+| Strahler   | [-]     | Integer | The Strahler order of each river reach |
+| Seg_ID     | [-]     | Integer | The unique ID of each river reach |
+| Seg_order  | [-]     | Integer | The unique ID of each river segment in each river reach |
+| Max_DEM    | m     | Float   | The maximum elevation along the river segment |
+| Min_DEM    | m     | Float   | The minimum elevation along the river segment |
 | DA_Obs     | [km<sup>2</sup>]     | Float   | Basin drainage area reported by institution providing streamflow gauge observations; 0.0 for basins w/o streamflow gauge station |
 | DA_error   | [%]     | Float   | Error defined by ratio between drainage area based on routing product (`DrainArea`) and basin drainage area reported by institution providing streamflow gauge observations (`DA_Obs`) |
 | Obs_NM     | [-]     | String  | Name of streamflow observation gauging station (`Null` for basins w/o streamflow gauging station) |
@@ -70,15 +70,16 @@ The following attributes can be found in `finalcat_info`:
 
 | Name | Unit | Type | Description and Specific Values |
 | :--- | :--- | :--- | :------------------------------ |
-| DA_obs       | [km<sup>2</sup>] | Float   | Basin drainage area reported by institution providing streamflow gauge observations | 
-| SRC_obs      | [-] | String  | Country operating streamflow gauging station (CA=WSC and US=USGS; `Null` for basins w/o streamflow gauging station | 
-| SubId      | [-] | Integer | (Sub)Basins ID |   
-| DrainArea  | [m<sup>2</sup>]    | Float   | Basin drainage area based on routing product |
-| DA_error   | [%]     | Float   | Error defined by ratio between drainage area based on routing product (`DrainArea`) and basin drainage area reported by institution providing streamflow gauge observations (`DA_Obs`) |
+| DA_obs       | [km<sup>2</sup>] | Float   | Basin drainage area upstream of the gauge as reported by institution providing streamflow gauge observations | 
+| SRC_obs      | [-] | String  | Country operating streamflow gauging station (CA=WSC and US=USGS) | 
+| SubId      | [-] | Integer | (Sub)Basins ID whose outlet is defined to best correspond to the streamflow gauge location  |   
+| DrainArea  | [m<sup>2</sup>]    | Float   | Basin drainage area upstream of the gauge based on routing product |
+| DA_error   | [%]     | Float   | The difference between DrainArea and DA_obs. Calculated as the ratio between drainage area based on routing product (DrainArea) and basin drainage area reported by institution providing streamflow gauge observations (DA_Obs) |
 | Obs_NM   | [-] | String  | Name of streamflow observation gauging station | 
-| Use_region   | [-] | Integer  | Define which products needs to be used <br> 1: Use drainage_region_XXXX, because the drainage area controlled by this gauge covering more than one sub-region; <br> 0: Use drainage_region_XXXX_YYYYY can be directly used for this gauge | 
-| Region    | [-] | String | Drainage Region code XXXX |
-| Sub_Reg   | [-] | String | Sub-region code YYYYY |
+| Use_region   | [-] | Integer  | Defines the spatial extent of the routing product required to cover the drainage area of the streamflow gauge (a guide for users). <br>1: drainage_region_XXXX  required in order to cover entire gauge drainage basin (because the drainage area of this gauge covers more than one sub-region);<br>0: A single drainage subregion (Sub_Reg) covers the entire gauge drainage basin.  It is named as drainage_region_XXXX_YYYYY. Downloading an entire Region is not required if only interested in this gauge.| 
+| Region    | [-] | String | Drainage Region code XXXX which contains the gauge. Note each drainage region drains into an ocean directly, not to another region. |
+| Sub_Reg   | [-] | String | Sub-region code YYYYY which contains the gauge |
+
 ### XXXXX `river_without_merging_lakes`
 
 The attributes are the same as in `final cat_info.*`. Please see [here](https://github.com/dustming/basinmaker/wiki/Routing-Product-v2#catchment-information-shapefile-finalcat_info).
