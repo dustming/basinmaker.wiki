@@ -1,0 +1,31 @@
+Veg_ID,MNR Notes,VEG_C
+-99,unknown,WATER
+-9,Other,WATER
+1,Open Water,WATER
+2,Water shallow sedimented,WATER
+3,Shoreline  Open Shoreline,NO_VEG
+4,Mudflats,NO_VEG
+5,Marsh intertidal,NO_VEG
+6,Swamp deciduous,FOREST
+7,Fen open  Fen treed,FOREST
+8,Bog open  Bog treed,FOREST
+10,Tundra Heath,FOREST
+11,Forest sparse,FOREST
+12,Forest,FOREST
+13,Forest dense deciduous,FOREST
+14,Forest dense,FOREST
+15, Forest dense coniferous,FOREST
+16,Plantations Treed Cultivated,FOREST
+17,Hedge Rows,FOREST
+18,Forest Depletion cuts,FOREST
+19,Forest Depletion cuts,FOREST
+20,Alvar,GRASS
+21,Open Sand Barren and Dune,NO_VEG
+22,Open Tallgrass Prairie,GRASS
+23,Tallgrass Savannah,GRASS
+24,Tallgrass Woodland,GRASS
+25,Sand Gravel Mine Tailings,NO_VEG
+26,Bedrock,NO_VEG
+27,Settlement  Infrastructure,NO_VEG
+28,Agriculture,CROP
+-1,-,LAKE
